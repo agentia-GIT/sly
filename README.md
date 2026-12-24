@@ -29,7 +29,7 @@ Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. 
 
 Le jeu tient en deux archives, à cause de la taille limite de GitHub :
 
-1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (53 Mo).
+1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (57 Mo).
 2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
 3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
 
