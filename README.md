@@ -18,18 +18,18 @@ Où en est le projet : le jeu principal est en construction. Ce dépôt contient
 4. [Jouer](#4-jouer)
 5. [La pause](#5-la-pause)
 6. [Les animaux](#6-les-animaux)
-7. [Les ruines et les centrales](#7-les-ruines-et-les-centrales)
+7. [Les ruines, les monuments et les véhicules](#7-les-ruines-les-monuments-et-les-véhicules)
 8. [Mettre à jour](#8-mettre-à-jour)
 9. [En cas de problème](#9-en-cas-de-problème)
 10. [Crédits](#10-crédits)
 
 ## 1. Installer
 
-Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. Une connexion internet sert à charger le quartier et la météo du lieu tiré au hasard, et à chercher les mises à jour.
+Il faut Windows 10 ou 11 en 64 bits et environ 580 Mo libres, archive comprise. Une connexion internet sert à charger le quartier et la météo du lieu tiré au hasard, et à chercher les mises à jour.
 
 Le jeu tient en deux archives, à cause de la taille limite de GitHub :
 
-1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (58 Mo).
+1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (70 Mo).
 2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
 3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
 
@@ -68,7 +68,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 |---|---|
 | 1 | Ton matériel : carte graphique, processeur, disque |
 | 2 | Les touches. Clique sur une touche, puis appuie sur la nouvelle |
-| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, équipements d'énergie, palissade, terrain, sons |
+| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, équipements d'énergie, monuments, véhicules, palissade, terrain, sons |
 | 4 | Le nuage : cherche les mises à jour sur ce dépôt et les installe toutes. Voir [Mettre à jour](#8-mettre-à-jour) |
 | 5 | Installer une mise à jour depuis un fichier `.gzl` |
 | 6 | Réglage automatique d'après ton matériel. Les petits points montrent les valeurs conseillées |
@@ -95,7 +95,7 @@ Si le jeu saccade, baisse d'abord la qualité (7) : c'est elle qui change le plu
 
 ### Le lieu
 
-Le lanceur tire une ville parmi 243, puis cherche autour un carré de 500 m où l'on peut circuler. Le jeu y reprend ce qui est cartographié : emprise des bâtiments, routes, voies ferrées, bois, plans d'eau et relief. Les pentes les plus raides sont adoucies pour rester praticables. Les bâtiments sont ensuite mis en ruine, et les épaves placées au hasard.
+Le lanceur tire une ville parmi 243, puis cherche autour un carré de 500 m où l'on peut circuler. Le jeu y reprend ce qui est cartographié : emprise des bâtiments, routes, voies ferrées, bois, plans d'eau et relief. Les pentes les plus raides sont adoucies pour rester praticables. Les bâtiments sont ensuite mis en ruine. Les épaves, les centrales et les monuments sont placés au hasard, en favorisant ceux du pays.
 
 Les données ne demandent ni compte ni clé. Elles sont gardées sur ton PC, dans le dossier du jeu, pendant 60 jours et dans la limite de 150 Mo. Sans connexion, ou si le chargement dépasse 25 secondes, le jeu prend un terrain de secours livré avec lui.
 
@@ -176,27 +176,35 @@ Ils courent plus vite que toi, mais se fatiguent en quelques secondes. Les quinz
 
 ![Les animaux dans le jeu](images/07-animaux-en-jeu.jpg)
 
-## 7. Les ruines et les centrales
+## 7. Les ruines, les monuments et les véhicules
 
 Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Les dégâts changent à chaque partie.
 
 ![Bâtiments en ruine](images/09-ruines.jpg)
 
-De grandes installations d'énergie, elles aussi à l'abandon, servent de repères de loin.
+### Les monuments
 
-![Les neuf équipements d'énergie](images/10-energies.png)
+Chaque zone compte au moins un monument, visible dès le départ dans la plupart des cas. Le premier vient presque toujours du pays où tu te trouves, quand ce pays en a un dans le jeu ; sinon, plutôt du même continent. Tu peux entrer dans ceux qui sont ouverts et monter leurs marches.
 
-| N° | Équipement | Où le trouver |
-|---|---|---|
-| 1 | Centrale à charbon | Près d'une route |
-| 2 | Centrale à gaz | Près d'une route |
-| 3 | Barrage hydroélectrique | Près d'un cours d'eau |
-| 4 | Centrale solaire photovoltaïque | Dans les champs, tournée vers le sud |
-| 5 | Éolienne, plusieurs par zone | Dans les champs |
-| 6 | Centrale nucléaire | À l'écart |
-| 7 | Centrale à bioénergie | Près d'une route |
-| 8 | Centrale géothermique | À l'écart |
-| 9 | Batteries de stockage | Près d'une route |
+![Six monuments dans le jeu](images/11-monuments-en-jeu.jpg)
+
+Il y en a 50. Ce sont des interprétations réduites et simplifiées, pas des copies.
+
+![Les 50 monuments et leur pays](images/12-monuments.jpg)
+
+### Les équipements d'énergie
+
+De grandes installations à l'abandon servent de repères de loin. Il en existe 39, choisies selon le pays : celles qui vont au bord de l'eau, près d'une route ou en plein champ sont placées en conséquence.
+
+![Les 39 équipements d'énergie et leur pays](images/10-energies.jpg)
+
+### Les véhicules
+
+Les 50 véhicules vont de 1990 à 2026. Tu croises surtout ceux de la région : camions décorés au Pakistan, bus à étage au Royaume-Uni. Les modèles sont génériques, sans marque.
+
+![Un camion décoré et un bus à étage dans le jeu](images/13-vehicules-en-jeu.jpg)
+
+![Les 50 véhicules, leur pays et leur année](images/14-vehicules.jpg)
 
 ## 8. Mettre à jour
 
@@ -253,4 +261,4 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Sons : Pixabay et Mixkit
 - Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT
 
-Les animaux, les objets, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
+Les animaux, les objets, les véhicules, les monuments, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
