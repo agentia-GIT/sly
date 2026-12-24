@@ -1,7 +1,7 @@
 {
  "jeu": "Projet Msca",
  "date": "2026-12-24",
- "lanceur": "23.2.0",
+ "lanceur": "23.3.0",
  "fichiers": [
   {
    "nom": "animaux",
@@ -12,10 +12,17 @@
   },
   {
    "nom": "cloture",
+   "version": "1.1.0",
+   "fichier": "cloture-1.1.0.gzl",
+   "octets": 7919141,
+   "sha256": "7e9b5b06c41885c1d6d47b921a7dca38a9b96cb0d0c1eed9a57ba65a1ab1eacf"
+  },
+  {
+   "nom": "equipement_energies",
    "version": "1.0.0",
-   "fichier": "cloture-1.0.0.gzl",
-   "octets": 4236418,
-   "sha256": "308427f80f292aeda01d050e4b55cf2b29d97cca5dd8ea1b235da647443b54e2"
+   "fichier": "equipement_energies-1.0.0.gzl",
+   "octets": 961428,
+   "sha256": "9d3d7839a200fe34d693df3aa29dcca44befb44377999d5b54961a7ca410fb63"
   },
   {
    "nom": "heroine",
@@ -33,10 +40,10 @@
   },
   {
    "nom": "programme",
-   "version": "23.2.0",
-   "fichier": "programme-23.2.0.gzl",
-   "octets": 350182,
-   "sha256": "84033a7632d1e88dc2aaed1fb07830a6a641970c45b525f923ca6bd1193c6fb2"
+   "version": "23.3.0",
+   "fichier": "programme-23.3.0.gzl",
+   "octets": 362357,
+   "sha256": "9a7f53aaba9df1a41ca3197a1b0460d9c7d5fb984537a7129eee5b0a51cbd6db"
   },
   {
    "nom": "sons",

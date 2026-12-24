@@ -6,9 +6,9 @@ Gratuit : ni vente, ni don, ni publicité.
 
 [Télécharger](#1-installer) · [Vidéos](https://www.youtube.com/@ProjetMsca)
 
-![Le jeu : Sly devant des éléphants et des zombies](images/03-en-jeu.png)
+![Le jeu : Sly, un lion et des zombies devant une centrale à charbon en ruine](images/03-en-jeu.png)
 
-Où en est le projet : le niveau d'essai est jouable, le jeu principal est en construction. Ce dépôt contient le programme prêt à lancer, ses mises à jour et ce guide. Il ne contient pas le code source.
+Où en est le projet : le jeu principal est en construction. Ce dépôt contient le programme prêt à lancer, ses mises à jour et ce guide. Il ne contient pas le code source.
 
 ## Sommaire
 
@@ -17,8 +17,8 @@ Où en est le projet : le niveau d'essai est jouable, le jeu principal est en co
 3. [Les réglages](#3-les-réglages)
 4. [Jouer](#4-jouer)
 5. [La pause](#5-la-pause)
-6. [Le niveau d'essai et son panneau](#6-le-niveau-dessai-et-son-panneau)
-7. [Les animaux](#7-les-animaux)
+6. [Les animaux](#6-les-animaux)
+7. [Les ruines et les centrales](#7-les-ruines-et-les-centrales)
 8. [Mettre à jour](#8-mettre-à-jour)
 9. [En cas de problème](#9-en-cas-de-problème)
 10. [Crédits](#10-crédits)
@@ -29,7 +29,7 @@ Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. 
 
 Le jeu tient en deux archives, à cause de la taille limite de GitHub :
 
-1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (52 Mo).
+1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (53 Mo).
 2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
 3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
 
@@ -58,8 +58,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 | 3 | Pays et ville |
 | 4 | Jour ou nuit, température, pluie en mm et vent en km/h, en direct |
 | 5 | Lancer le jeu principal. Tant qu'il n'est pas livré, le bouton tremble |
-| 6 | Ouvrir le niveau d'essai, protégé par un mot de passe |
-| 7 | Plein écran ou fenêtre |
+| 6 | Plein écran ou fenêtre |
 
 ## 3. Les réglages
 
@@ -69,7 +68,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 |---|---|
 | 1 | Ton matériel : carte graphique, processeur, disque |
 | 2 | Les touches. Clique sur une touche, puis appuie sur la nouvelle |
-| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, palissade, terrain, sons |
+| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, équipements d'énergie, palissade, terrain, sons |
 | 4 | Mise à jour en ligne (pas encore active) |
 | 5 | Installer une mise à jour depuis un fichier `.gzl` |
 | 6 | Réglage automatique d'après ton matériel. Les petits points montrent les valeurs conseillées |
@@ -117,6 +116,7 @@ La carte tourne avec Sly : ce qui est devant elle est toujours en haut. Le trait
 - Un zombie te repère à moins de 10 mètres. Une balle dans la tête suffit, sinon il en faut de 1 à 10.
 - Monte sur une voiture ou un conteneur : au-dessus de 1,15 m, les zombies ne t'atteignent plus. Les grands animaux, eux, montent plus haut.
 - Un vent de face te ralentit, un vent fort de côté te pousse.
+- Les bâtiments en ruine s'ouvrent par une porte ou une brèche. On peut aussi tirer par les fenêtres.
 - Accroupie, tu approches les animaux de plus près.
 
 ## 5. La pause
@@ -131,53 +131,10 @@ Appuie sur Échap. Tout se fige : Sly, les zombies, les animaux, la pluie, les n
 | 2 | Recommencer le niveau |
 | 3 | Revenir à l'accueil |
 | 4 | Nombre de zombies, de 1 à 500. Le niveau se recharge |
-| 5 | Replier ou déplier le panneau du niveau d'essai |
 
-## 6. Le niveau d'essai et son panneau
+## 6. Les animaux
 
-C'est l'atelier du jeu : une zone de 500 m sur 500 m, relevée sur un vrai terrain et fermée par une palissade. Le panneau de droite règle tout. Mets le jeu en pause pour libérer la souris.
-
-![Panneau du niveau d'essai](images/07-panneau.png)
-
-| N° | Section | À quoi elle sert |
-|---|---|---|
-| 1 | Météo, mer et lieu | 15 temps tout prêts et un curseur pour chaque élément. Le son et le vent changent tout de suite ; **Recharger le décor** refait le ciel, la pluie et la neige |
-| 2 | Carte, végétation et objets | Changer de climat (plantes et animaux suivent), aller à un bord de la zone, tout replacer au hasard |
-| 3 | Vent et déplacements | Force du vent sur les personnages |
-| 4 | Volumes | Ambiances et bruitages, séparément |
-| 5 | Options du jeu | Zombies, qualité, vie et munitions infinies |
-| 6 | Bruitages | Écouter chaque bruit |
-| 7 | Ambiances | Écouter chaque ambiance |
-
-### Tester les animaux
-
-En haut du panneau, le banc d'essai montre les 20 animaux un par un.
-
-![Banc d'essai des animaux numéroté](images/06-banc-animaux.png)
-
-| N° | Rôle |
-|---|---|
-| 1 | L'animal en 3D, animé même en pause. Glisse pour tourner, molette pour zoomer |
-| 2 | Ses mouvements : marche, course, attaque et d'autres selon l'espèce |
-| 3 | Choisir l'espèce. Souligné : elle vit dans le climat de la zone |
-| 4 | La faire venir devant Sly, avec le nombre et la distance choisis au-dessus |
-| 5 | Donner un ordre aux animaux appelés. **Libre** leur rend leur comportement naturel |
-| 6 | Reprendre le jeu pour les voir agir |
-| 7 | Les rendre sans danger, ou rendre Sly invincible |
-| 8 | Enlever les animaux appelés, les enlever tous, ou repeupler la zone |
-| 9 | Quantité d'animaux dans la zone, de 0 à 3 fois la normale |
-
-Un premier essai en cinq gestes :
-
-1. Entre dans le niveau d'essai, lance la partie, puis appuie sur Échap.
-2. Choisis **Lion**, puis **Course** pour voir son galop.
-3. Règle **Distance** sur 30 m et clique sur **Faire venir devant Sly**.
-4. Clique sur **Vie infinie**, puis sur **Attaque**.
-5. Clique sur **Reprendre le jeu**.
-
-## 7. Les animaux
-
-![Les 20 animaux](images/08-animaux.png)
+![Les 20 animaux](images/06-animaux.png)
 
 Chaque climat a ses espèces, réparties au hasard. Leur nombre suit la surface de la carte.
 
@@ -201,9 +158,35 @@ Seuls les cinq en gras attaquent et peuvent être tués. Une balle dans la tête
 | Lion | Il rampe, se fige si tu le regardes, puis bondit | 6 | 16 à 28 |
 | Jaguar | Comme le lion | 5 | 16 à 26 |
 
+Chacun a plusieurs attaques : coup de patte, frappe dressé sur les pattes arrière et morsure pour les félins et les ours ; coup de défenses, piétinement et coup de trompe pour l'éléphant. Blessé, l'animal boite et ralentit.
+
+![Course, attaque et mort du lion, de l'ours et de l'éléphant](images/08-mouvements.jpg)
+
 Ils courent plus vite que toi, mais se fatiguent en quelques secondes. Les quinze autres fuient : terrier, tronc d'arbre, sable ou grands bonds.
 
-![Les animaux dans le jeu](images/09-animaux-en-jeu.jpg)
+![Les animaux dans le jeu](images/07-animaux-en-jeu.jpg)
+
+## 7. Les ruines et les centrales
+
+Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Les dégâts changent à chaque partie.
+
+![Bâtiments en ruine](images/09-ruines.jpg)
+
+De grandes installations d'énergie, elles aussi à l'abandon, servent de repères de loin.
+
+![Les neuf équipements d'énergie](images/10-energies.png)
+
+| N° | Équipement | Où le trouver |
+|---|---|---|
+| 1 | Centrale à charbon | Près d'une route |
+| 2 | Centrale à gaz | Près d'une route |
+| 3 | Barrage hydroélectrique | Près d'un cours d'eau |
+| 4 | Centrale solaire photovoltaïque | Dans les champs, tournée vers le sud |
+| 5 | Éolienne, plusieurs par zone | Dans les champs |
+| 6 | Centrale nucléaire | À l'écart |
+| 7 | Centrale à bioénergie | Près d'une route |
+| 8 | Centrale géothermique | À l'écart |
+| 9 | Batteries de stockage | Près d'une route |
 
 ## 8. Mettre à jour
 
@@ -243,4 +226,4 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Sons : Pixabay et Mixkit
 - Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT
 
-Les animaux, les objets et la végétation ont été créés pour ce projet.
+Les animaux, les objets, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
