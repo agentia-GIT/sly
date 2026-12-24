@@ -25,7 +25,7 @@ Où en est le projet : le jeu principal est en construction. Ce dépôt contient
 
 ## 1. Installer
 
-Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. Une connexion internet sert à lire la météo réelle.
+Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. Une connexion internet sert à lire la météo réelle et à chercher les mises à jour.
 
 Le jeu tient en deux archives, à cause de la taille limite de GitHub :
 
@@ -69,7 +69,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 | 1 | Ton matériel : carte graphique, processeur, disque |
 | 2 | Les touches. Clique sur une touche, puis appuie sur la nouvelle |
 | 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, équipements d'énergie, palissade, terrain, sons |
-| 4 | Mise à jour en ligne (pas encore active) |
+| 4 | Le nuage : cherche les mises à jour sur ce dépôt et les installe toutes. Voir [Mettre à jour](#8-mettre-à-jour) |
 | 5 | Installer une mise à jour depuis un fichier `.gzl` |
 | 6 | Réglage automatique d'après ton matériel. Les petits points montrent les valeurs conseillées |
 | 7 | Qualité, de 1 à 4 |
@@ -77,6 +77,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 | 9 | Résolution |
 | 10 | Images par seconde, au maximum |
 | 11 | Synchronisation avec l'écran |
+| 12 | Le numéro de version du jeu |
 
 Si le jeu saccade, baisse d'abord la qualité (7) : c'est elle qui change le plus de choses.
 
@@ -190,7 +191,20 @@ De grandes installations d'énergie, elles aussi à l'abandon, servent de repèr
 
 ## 8. Mettre à jour
 
-Pas besoin de tout retélécharger : une mise à jour est un petit fichier `.gzl`.
+Dans les réglages, clique sur le nuage. Le jeu cherche les nouveautés sur ce dépôt, télécharge ce qui est plus récent que ta version, le vérifie et l'installe. Un anneau autour du nuage montre l'avancement.
+
+| Le nuage devient | Signification |
+|---|---|
+| Une flèche qui tourne | Le jeu a été mis à jour, il redémarre tout seul |
+| Une coche | Des bibliothèques ont été mises à jour |
+| Un signe égal | Tu as déjà la dernière version |
+| Un nuage barré | GitHub ne répond pas. Vérifie ta connexion et réessaie |
+| Un cadenas | Un fichier est abîmé ou modifié : il a été refusé |
+| Une croix | L'installation a échoué. Vérifie la place libre sur ton disque |
+
+Le nuage fonctionne à partir de la version 23.4. Avec une version plus ancienne, fais une fois la mise à jour à la main.
+
+### À la main
 
 1. Ouvre le dossier [`Update`](Update) de ce dépôt.
 2. Télécharge les fichiers dont le numéro est plus grand que celui affiché dans tes réglages.
@@ -214,7 +228,8 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 | Windows bloque le lancement | Voir [Installer](#1-installer) |
 | Le jeu saccade | Baisse la qualité, puis le nombre de zombies |
 | Pas de météo | Vérifie la connexion internet |
-| La mise à jour ne s'installe pas | Vérifie que `Update` est à côté de `Lanceur`, que le fichier n'a pas été renommé et que son numéro est plus grand |
+| Le nuage reste barré | Vérifie la connexion internet, ou fais la mise à jour [à la main](#à-la-main) |
+| La mise à jour à la main ne s'installe pas | Vérifie que `Update` est à côté de `Lanceur`, que le fichier n'a pas été renommé et que son numéro est plus grand |
 | La souris reste bloquée dans le jeu | Appuie sur Échap |
 | Autre chose | Décris-le dans [Issues](https://github.com/agentia-GIT/sly/issues), avec la version du programme et ta carte graphique |
 

@@ -1,6 +1,8 @@
 DOSSIER DES MISES A JOUR - Projet Msca
 
-Pose les fichiers .gzl dans TON dossier Update, à côté du dossier Lanceur, sans les renommer ni les ouvrir. Lance ensuite GZ.exe : le jeu les contrôle et les installe tout seul.
+Le plus simple : dans les réglages du jeu, clique sur le nuage. Il cherche et installe tout (à partir de la version 23.4).
+
+À la main : pose les fichiers .gzl dans TON dossier Update, à côté du dossier Lanceur, sans les renommer ni les ouvrir. Lance ensuite GZ.exe : le jeu les contrôle et les installe tout seul.
 
 programme-x.y.z.gzl  : le jeu lui-même (écrans, règles, niveau)
 animaux, equipement_energies, objets, vegetation, cloture, terrain, sons, heroine, zombie : les bibliothèques
