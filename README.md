@@ -1,6 +1,6 @@
 # Sly : Projet Msca
 
-Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments, sa météo, sa végétation et sa faune.
+Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation et la faune suivent son climat.
 
 Gratuit : ni vente, ni don, ni publicité.
 
