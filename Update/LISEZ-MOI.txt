@@ -1,0 +1,12 @@
+DOSSIER DES MISES A JOUR - Projet Msca
+
+Pose les fichiers .gzl dans TON dossier Update, à côté du dossier Lanceur, sans les renommer ni les ouvrir. Lance ensuite GZ.exe : le jeu les contrôle et les installe tout seul.
+
+programme-x.y.z.gzl  : le jeu lui-même (écrans, règles, niveau)
+animaux, objets, vegetation, cloture, terrain, sons, heroine, zombie : les bibliothèques
+
+- Seuls les fichiers plus récents que ta version servent à quelque chose.
+- Un fichier modifié, abîmé ou plus ancien que la version installée est ignoré.
+- Si une mise à jour du programme n'arrive pas à s'ouvrir deux fois de suite, le jeu reprend la version livrée avec le lanceur.
+- Les versions en place se lisent dans les réglages.
+- Une fois installés, les anciens fichiers peuvent être supprimés.

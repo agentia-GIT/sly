@@ -1,0 +1,70 @@
+{
+ "jeu": "Projet Msca",
+ "date": "2026-12-24",
+ "lanceur": "23.2.0",
+ "fichiers": [
+  {
+   "nom": "animaux",
+   "version": "1.0.0",
+   "fichier": "animaux-1.0.0.gzl",
+   "octets": 1041725,
+   "sha256": "7fe9e816cbf7063ae6af6667de895c0b5adab75047e6e23cba408163a0a4fdbf"
+  },
+  {
+   "nom": "cloture",
+   "version": "1.0.0",
+   "fichier": "cloture-1.0.0.gzl",
+   "octets": 4236418,
+   "sha256": "308427f80f292aeda01d050e4b55cf2b29d97cca5dd8ea1b235da647443b54e2"
+  },
+  {
+   "nom": "heroine",
+   "version": "1.0.0",
+   "fichier": "heroine-1.0.0.gzl",
+   "octets": 2571762,
+   "sha256": "49d06b573652baa808fa73e1a754a0aa0beaff54f349cbde0b2be6837aa97fc9"
+  },
+  {
+   "nom": "objets",
+   "version": "2.0.0",
+   "fichier": "objets-2.0.0.gzl",
+   "octets": 2879743,
+   "sha256": "94349c538fc2c98fc99ba168c61b2d210666952af61053afe611155821918d7f"
+  },
+  {
+   "nom": "programme",
+   "version": "23.2.0",
+   "fichier": "programme-23.2.0.gzl",
+   "octets": 350182,
+   "sha256": "84033a7632d1e88dc2aaed1fb07830a6a641970c45b525f923ca6bd1193c6fb2"
+  },
+  {
+   "nom": "sons",
+   "version": "1.0.0",
+   "fichier": "sons-1.0.0.gzl",
+   "octets": 1829610,
+   "sha256": "6550aff648a80e7126be0d6931fa29548a0c3719978c45f67a5c290da40e250c"
+  },
+  {
+   "nom": "terrain",
+   "version": "1.0.0",
+   "fichier": "terrain-1.0.0.gzl",
+   "octets": 54493,
+   "sha256": "e89e011d1f5d1a9ca711e89cf6eaa3305b72b03aab1fa56a65beb888b6c0fd3b"
+  },
+  {
+   "nom": "vegetation",
+   "version": "2.0.0",
+   "fichier": "vegetation-2.0.0.gzl",
+   "octets": 2464556,
+   "sha256": "78d210365174839c91528ef48ee194db17164ef77a4268ea60f63808d78c0a46"
+  },
+  {
+   "nom": "zombie",
+   "version": "1.0.0",
+   "fichier": "zombie-1.0.0.gzl",
+   "octets": 2241093,
+   "sha256": "4e9975d3a6caf569767335e76723709af9fe6ee270acc3ce22959cb5a72d0185"
+  }
+ ]
+}

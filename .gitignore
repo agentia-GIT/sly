@@ -1,0 +1,5 @@
+*.zip
+*.exe
+*.pem
+secret_maitre*
+Bibliotheques_prive/
