@@ -1,10 +1,10 @@
 # Sly : Projet Msca
 
-Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver, face aux zombies et aux animaux sauvages. Le ciel, la végétation et la faune suivent le climat réel d'un lieu.
+Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments, sa météo, sa végétation et sa faune.
 
 Gratuit : ni vente, ni don, ni publicité.
 
-[Télécharger](#1-installer) · [Vidéos](https://www.youtube.com/@ProjetMsca)
+[Télécharger](#1-installer) · [Site web](https://www.projetmsca.eu) · [Vidéos](https://www.youtube.com/@ProjetMsca)
 
 ![Le jeu : Sly, un lion et des zombies devant une centrale à charbon en ruine](images/03-en-jeu.png)
 
@@ -25,11 +25,11 @@ Où en est le projet : le jeu principal est en construction. Ce dépôt contient
 
 ## 1. Installer
 
-Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. Une connexion internet sert à lire la météo réelle et à chercher les mises à jour.
+Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. Une connexion internet sert à charger le quartier et la météo du lieu tiré au hasard, et à chercher les mises à jour.
 
 Le jeu tient en deux archives, à cause de la taille limite de GitHub :
 
-1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (57 Mo).
+1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (58 Mo).
 2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
 3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
 
@@ -78,6 +78,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 | 10 | Images par seconde, au maximum |
 | 11 | Synchronisation avec l'écran |
 | 12 | Le numéro de version du jeu |
+| 13 | Trois liens : ce dépôt GitHub, le site web et la chaîne YouTube |
 
 Si le jeu saccade, baisse d'abord la qualité (7) : c'est elle qui change le plus de choses.
 
@@ -91,6 +92,14 @@ Si le jeu saccade, baisse d'abord la qualité (7) : c'est elle qui change le plu
 | 4 | Lieu et météo |
 | 5 | Viseur |
 | 6 | Mini-carte |
+
+### Le lieu
+
+Le lanceur tire une ville parmi 243, puis cherche autour un carré de 500 m où l'on peut circuler. Le jeu y reprend ce qui est cartographié : emprise des bâtiments, routes, voies ferrées, bois, plans d'eau et relief. Les pentes les plus raides sont adoucies pour rester praticables. Les bâtiments sont ensuite mis en ruine, et les épaves placées au hasard.
+
+Les données ne demandent ni compte ni clé. Elles sont gardées sur ton PC, dans le dossier du jeu, pendant 60 jours et dans la limite de 150 Mo. Sans connexion, ou si le chargement dépasse 25 secondes, le jeu prend un terrain de secours livré avec lui.
+
+Les régions peu cartographiées ont moins de bâtiments : c'est l'état des données libres, pas une panne.
 
 ### Les commandes
 
@@ -137,7 +146,7 @@ Appuie sur Échap. Tout se fige : Sly, les zombies, les animaux, la pluie, les n
 
 ![Les 20 animaux](images/06-animaux.png)
 
-Chaque climat a ses espèces, réparties au hasard. Leur nombre suit la surface de la carte.
+Chaque climat a ses espèces, réparties au hasard. Leur nombre suit la surface de la carte. Chacune a son allure : le lynx marche seul et sans se presser, les lycaons trottent en file, l'écureuil avance par à-coups, les sangliers fouillent en famille.
 
 | Climat | Animaux |
 |---|---|
@@ -161,7 +170,7 @@ Seuls les cinq en gras attaquent et peuvent être tués. Une balle dans la tête
 
 Chacun a plusieurs attaques : coup de patte, frappe dressé sur les pattes arrière et morsure pour les félins et les ours ; coup de défenses, piétinement et coup de trompe pour l'éléphant. Blessé, l'animal boite et ralentit.
 
-![Course, attaque et mort du lion, de l'ours et de l'éléphant](images/08-mouvements.jpg)
+![Une foulée du lion, de l'ours brun, de l'éléphant, du chamois, de l'écureuil et du renard polaire](images/08-mouvements.jpg)
 
 Ils courent plus vite que toi, mais se fatiguent en quelques secondes. Les quinze autres fuient : terrier, tronc d'arbre, sable ou grands bonds.
 
@@ -228,6 +237,7 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 | Windows bloque le lancement | Voir [Installer](#1-installer) |
 | Le jeu saccade | Baisse la qualité, puis le nombre de zombies |
 | Pas de météo | Vérifie la connexion internet |
+| Toujours le même terrain | Le quartier n'a pas pu être chargé : vérifie la connexion internet, puis relance une partie |
 | Le nuage reste barré | Vérifie la connexion internet, ou fais la mise à jour [à la main](#à-la-main) |
 | La mise à jour à la main ne s'installe pas | Vérifie que `Update` est à côté de `Lanceur`, que le fichier n'a pas été renommé et que son numéro est plus grand |
 | La souris reste bloquée dans le jeu | Appuie sur Échap |
@@ -236,7 +246,9 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 ## 10. Crédits
 
 - Personnages et animations humaines : Mixamo
-- Terrain et relief : IGN, BD TOPO et RGE ALTI, Licence Ouverte
+- Rues et bâtiments : [© les contributeurs d'OpenStreetMap](https://www.openstreetmap.org/copyright), [© OpenMapTiles](https://openmaptiles.org), tuiles servies par [OpenFreeMap](https://openfreemap.org)
+- Relief : [Mapterhorn](https://mapterhorn.com/attribution)
+- Terrain de secours : IGN, BD TOPO et RGE ALTI, Licence Ouverte
 - Météo : [Open-Meteo](https://open-meteo.com), CC BY 4.0
 - Sons : Pixabay et Mixkit
 - Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT

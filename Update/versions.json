@@ -1,14 +1,14 @@
 {
  "jeu": "Projet Msca",
  "date": "2026-12-24",
- "lanceur": "23.4.0",
+ "lanceur": "24.0.0",
  "fichiers": [
   {
    "nom": "animaux",
-   "version": "1.0.0",
-   "fichier": "animaux-1.0.0.gzl",
-   "octets": 1041725,
-   "sha256": "7fe9e816cbf7063ae6af6667de895c0b5adab75047e6e23cba408163a0a4fdbf"
+   "version": "2.0.0",
+   "fichier": "animaux-2.0.0.gzl",
+   "octets": 2106826,
+   "sha256": "5351effecf6a0d356b4e9e02044c016d210a3ca08b05fc64ed48861674df78d9"
   },
   {
    "nom": "cloture",
@@ -40,10 +40,10 @@
   },
   {
    "nom": "programme",
-   "version": "23.4.0",
-   "fichier": "programme-23.4.0.gzl",
-   "octets": 364836,
-   "sha256": "18c210153ec0403f873914144b36cf8ceb2dc8e4a4eea0ae5cad4416fb5890de"
+   "version": "24.0.0",
+   "fichier": "programme-24.0.0.gzl",
+   "octets": 378216,
+   "sha256": "cca5bbd74a68413f03178145a28cc48710e76306a5b918935cffe9ae8597dd17"
   },
   {
    "nom": "sons",
