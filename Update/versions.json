@@ -33,10 +33,10 @@
   },
   {
    "nom": "monuments",
-   "version": "1.0.0",
-   "fichier": "monuments-1.0.0.gzl",
-   "octets": 7274876,
-   "sha256": "952b39b4dd0ac23c4077934f25c11a39f3b27a5ef942d8eea28502555c436c2c"
+   "version": "2.0.0",
+   "fichier": "monuments-2.0.0.gzl",
+   "octets": 15946395,
+   "sha256": "c758ae2d57785f5b4f5d72390b49a446dcd124388da202bbda728719005cd1d9"
   },
   {
    "nom": "objets",
@@ -46,11 +46,18 @@
    "sha256": "94349c538fc2c98fc99ba168c61b2d210666952af61053afe611155821918d7f"
   },
   {
+   "nom": "passages",
+   "version": "1.0.0",
+   "fichier": "passages-1.0.0.gzl",
+   "octets": 5150239,
+   "sha256": "fd08b156e419f5b80c2d25b81dd3479c457009e8c88d709c856e14bd278fd1c8"
+  },
+  {
    "nom": "programme",
-   "version": "24.1.0",
-   "fichier": "programme-24.1.0.gzl",
-   "octets": 380207,
-   "sha256": "457e3b421336f23f26be53e53ae1beaac5f54480bb73ce22898141e946b9cdb7"
+   "version": "24.2.0",
+   "fichier": "programme-24.2.0.gzl",
+   "octets": 380777,
+   "sha256": "8abfa9ff1de2bf248b630cfffae67d591f63f4e60ea00ea802762d0ce6fcdffa"
   },
   {
    "nom": "sons",

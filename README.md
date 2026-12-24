@@ -18,7 +18,7 @@ Où en est le projet : le jeu principal est en construction. Ce dépôt contient
 4. [Jouer](#4-jouer)
 5. [La pause](#5-la-pause)
 6. [Les animaux](#6-les-animaux)
-7. [Les ruines, les monuments et les véhicules](#7-les-ruines-les-monuments-et-les-véhicules)
+7. [Les ruines, les monuments, les ponts et les véhicules](#7-les-ruines-les-monuments-les-ponts-et-les-véhicules)
 8. [Mettre à jour](#8-mettre-à-jour)
 9. [En cas de problème](#9-en-cas-de-problème)
 10. [Crédits](#10-crédits)
@@ -32,6 +32,7 @@ Le jeu tient en deux archives, à cause de la taille limite de GitHub :
 1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (70 Mo).
 2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
 3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
+4. Dans les réglages, clique sur le nuage : les archives contiennent la version 24.1, le nuage installe les nouveautés (environ 21 Mo).
 
 Si `GZ.exe` manque ou s'il réclame un fichier `.dll`, les deux archives n'ont pas été extraites au même endroit.
 
@@ -68,7 +69,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 |---|---|
 | 1 | Ton matériel : carte graphique, processeur, disque |
 | 2 | Les touches. Clique sur une touche, puis appuie sur la nouvelle |
-| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, équipements d'énergie, monuments, véhicules, palissade, terrain, sons |
+| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, équipements d'énergie, monuments, passages, véhicules, palissade, terrain, sons |
 | 4 | Le nuage : cherche les mises à jour sur ce dépôt et les installe toutes. Voir [Mettre à jour](#8-mettre-à-jour) |
 | 5 | Installer une mise à jour depuis un fichier `.gzl` |
 | 6 | Réglage automatique d'après ton matériel. Les petits points montrent les valeurs conseillées |
@@ -95,7 +96,7 @@ Si le jeu saccade, baisse d'abord la qualité (7) : c'est elle qui change le plu
 
 ### Le lieu
 
-Le lanceur tire une ville parmi 243, puis cherche autour un carré de 500 m où l'on peut circuler. Le jeu y reprend ce qui est cartographié : emprise des bâtiments, routes, voies ferrées, bois, plans d'eau et relief. Les pentes les plus raides sont adoucies pour rester praticables. Les bâtiments sont ensuite mis en ruine. Les épaves, les centrales et les monuments sont placés au hasard, en favorisant ceux du pays.
+Le lanceur tire une ville parmi 243, puis cherche autour un carré de 500 m où l'on peut circuler. Le jeu y reprend ce qui est cartographié : emprise des bâtiments, routes, voies ferrées, bois, plans d'eau et relief. Les pentes les plus raides sont adoucies pour rester praticables. Les bâtiments sont ensuite mis en ruine. Les épaves, les centrales, les monuments et les passages sont placés au hasard, en favorisant ceux du pays.
 
 Les données ne demandent ni compte ni clé. Elles sont gardées sur ton PC, dans le dossier du jeu, pendant 60 jours et dans la limite de 150 Mo. Sans connexion, ou si le chargement dépasse 25 secondes, le jeu prend un terrain de secours livré avec lui.
 
@@ -176,7 +177,7 @@ Ils courent plus vite que toi, mais se fatiguent en quelques secondes. Les quinz
 
 ![Les animaux dans le jeu](images/07-animaux-en-jeu.jpg)
 
-## 7. Les ruines, les monuments et les véhicules
+## 7. Les ruines, les monuments, les ponts et les véhicules
 
 Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Les dégâts changent à chaque partie.
 
@@ -184,13 +185,23 @@ Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit 
 
 ### Les monuments
 
-Chaque zone compte au moins un monument, visible dès le départ dans la plupart des cas. Le premier vient presque toujours du pays où tu te trouves, quand ce pays en a un dans le jeu ; sinon, plutôt du même continent. Tu peux entrer dans ceux qui sont ouverts et monter leurs marches.
+Chaque zone compte au moins un monument, visible dès le départ dans la plupart des cas. Le premier vient presque toujours du pays où tu te trouves : chacun des 198 pays du jeu en a au moins un, et certains modèles servent à plusieurs pays. Tu peux entrer dans ceux qui sont ouverts et monter leurs marches.
 
 ![Six monuments dans le jeu](images/11-monuments-en-jeu.jpg)
 
-Il y en a 50. Ce sont des interprétations réduites et simplifiées, pas des copies.
+Il y en a 100. Ce sont des interprétations réduites et simplifiées, pas des copies.
 
-![Les 50 monuments et leur pays](images/12-monuments.jpg)
+![Les 100 monuments et leurs pays](images/12-monuments.jpg)
+
+### Les ponts, les barrages et les autres passages
+
+Il en existe 50 : ponts, viaducs, barrages, écluses, tunnels, gués, bacs, passerelles, poste-frontière. Eux aussi suivent le pays, et chacun des 198 pays en a au moins un. Quand le quartier a une rivière, l'ouvrage est posé en travers ; sinon, il se trouve dans un creux du terrain ou au bord d'une route.
+
+![Six passages dans le jeu](images/15-passages-en-jeu.jpg)
+
+Tu peux monter sur la plupart de ceux qui ont une rampe. Beaucoup sont coupés au milieu.
+
+![Les 50 passages et leurs pays](images/16-passages.jpg)
 
 ### Les équipements d'énergie
 
@@ -261,4 +272,4 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Sons : Pixabay et Mixkit
 - Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT
 
-Les animaux, les objets, les véhicules, les monuments, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
+Les animaux, les objets, les véhicules, les monuments, les passages, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
