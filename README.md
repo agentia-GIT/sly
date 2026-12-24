@@ -4,7 +4,7 @@ Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec
 
 Gratuit : ni vente, ni don, ni publicité.
 
-[Télécharger](https://github.com/agentia-GIT/sly/releases/latest) · [Vidéos](https://www.youtube.com/@ProjetMsca)
+[Télécharger](#1-installer) · [Vidéos](https://www.youtube.com/@ProjetMsca)
 
 ![Le jeu : Sly devant des éléphants et des zombies](images/03-en-jeu.png)
 
@@ -27,9 +27,13 @@ Où en est le projet : le niveau d'essai est jouable, le jeu principal est en co
 
 Il faut Windows 10 ou 11 en 64 bits et environ 550 Mo libres, archive comprise. Une connexion internet sert à lire la météo réelle.
 
-1. Télécharge `Projet-Msca-win-x64.zip` sur la page [Releases](https://github.com/agentia-GIT/sly/releases/latest).
-2. Fais un clic droit sur le fichier, puis **Extraire tout**.
-3. Ouvre le dossier `Lanceur` et lance `GZ.exe`.
+Le jeu tient en deux archives, à cause de la taille limite de GitHub :
+
+1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (52 Mo).
+2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
+3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
+
+Si `GZ.exe` manque ou s'il réclame un fichier `.dll`, les deux archives n'ont pas été extraites au même endroit.
 
 Le programme n'est pas signé par un éditeur : Windows peut afficher un avertissement au premier lancement. Clique sur **Informations complémentaires**, puis **Exécuter quand même**, seulement si le fichier vient bien de cette page.
 
@@ -40,6 +44,8 @@ Projet-Msca
 ├─ Lanceur     le jeu (GZ.exe)
 └─ Update      les mises à jour à installer
 ```
+
+Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous Windows ? Dis-le dans [Issues](https://github.com/agentia-GIT/sly/issues).
 
 ## 2. L'écran d'accueil
 
@@ -221,6 +227,7 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 
 | Problème | Solution |
 |---|---|
+| `GZ.exe` manque ou réclame un fichier `.dll` | Extrais les deux archives dans le même dossier |
 | Windows bloque le lancement | Voir [Installer](#1-installer) |
 | Le jeu saccade | Baisse la qualité, puis le nombre de zombies |
 | Pas de météo | Vérifie la connexion internet |
