@@ -1,6 +1,6 @@
 # Sly : Projet Msca
 
-Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation et la faune suivent son climat.
+Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation, les animaux, les oiseaux et les insectes suivent son climat, sous un ciel de fin du monde.
 
 Gratuit : ni vente, ni don, ni publicité.
 
@@ -17,7 +17,7 @@ Où en est le projet : le jeu principal est en construction. Ce dépôt contient
 3. [Les réglages](#3-les-réglages)
 4. [Jouer](#4-jouer)
 5. [La pause](#5-la-pause)
-6. [Les animaux](#6-les-animaux)
+6. [Les animaux, les oiseaux et les insectes](#6-les-animaux-les-oiseaux-et-les-insectes)
 7. [Les ruines, les monuments, les ponts et les véhicules](#7-les-ruines-les-monuments-les-ponts-et-les-véhicules)
 8. [Mettre à jour](#8-mettre-à-jour)
 9. [En cas de problème](#9-en-cas-de-problème)
@@ -32,7 +32,7 @@ Le jeu tient en deux archives, à cause de la taille limite de GitHub :
 1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (70 Mo).
 2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
 3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
-4. Dans les réglages, clique sur le nuage : les archives contiennent la version 24.1, le nuage installe les nouveautés (environ 21 Mo).
+4. Dans les réglages, clique sur le nuage : les archives contiennent la version 24.1, le nuage installe les nouveautés (environ 26 Mo).
 
 Si `GZ.exe` manque ou s'il réclame un fichier `.dll`, les deux archives n'ont pas été extraites au même endroit.
 
@@ -69,7 +69,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 |---|---|
 | 1 | Ton matériel : carte graphique, processeur, disque |
 | 2 | Les touches. Clique sur une touche, puis appuie sur la nouvelle |
-| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, équipements d'énergie, monuments, passages, véhicules, palissade, terrain, sons |
+| 3 | Les versions installées : programme, Sly, zombie, objets, végétation, animaux, oiseaux, insectes, équipements d'énergie, monuments, passages, véhicules, palissade, terrain, sons |
 | 4 | Le nuage : cherche les mises à jour sur ce dépôt et les installe toutes. Voir [Mettre à jour](#8-mettre-à-jour) |
 | 5 | Installer une mise à jour depuis un fichier `.gzl` |
 | 6 | Réglage automatique d'après ton matériel. Les petits points montrent les valeurs conseillées |
@@ -93,6 +93,7 @@ Si le jeu saccade, baisse d'abord la qualité (7) : c'est elle qui change le plu
 | 4 | Lieu et météo |
 | 5 | Viseur |
 | 6 | Mini-carte |
+| 7 | L'écusson de Sly |
 
 ### Le lieu
 
@@ -101,6 +102,24 @@ Le lanceur tire une ville parmi 243, puis cherche autour un carré de 500 m où 
 Les données ne demandent ni compte ni clé. Elles sont gardées sur ton PC, dans le dossier du jeu, pendant 60 jours et dans la limite de 150 Mo. Sans connexion, ou si le chargement dépasse 25 secondes, le jeu prend un terrain de secours livré avec lui.
 
 Les régions peu cartographiées ont moins de bâtiments : c'est l'état des données libres, pas une panne.
+
+### Le ciel et l'air
+
+La fumée couvre le ciel, des villes mortes se découpent à l'horizon et quelques épaves brûlent encore. L'air change avec le climat et suit le vent du lieu.
+
+| Climat | Dans l'air |
+|---|---|
+| Polaire | Givre, neige soufflée au ras du sol, cendre |
+| Tempéré | Cendre, poussière, feuilles mortes |
+| Méditerranéen | Poussière, cendre, quelques braises |
+| Aride | Sable, poussière, tourbillons |
+| Tropical sec | Poussière, suie, braises |
+| Tropical humide | Spores, cendre, brume épaisse |
+| Montagnard | Neige fine, givre, cendre, brume froide |
+
+![Six climats, six ambiances](images/19-ambiances.jpg)
+
+Le nombre de particules baisse avec la qualité.
 
 ### Les commandes
 
@@ -143,11 +162,11 @@ Appuie sur Échap. Tout se fige : Sly, les zombies, les animaux, la pluie, les n
 | 3 | Revenir à l'accueil |
 | 4 | Nombre de zombies, de 1 à 500. Le niveau se recharge |
 
-## 6. Les animaux
+## 6. Les animaux, les oiseaux et les insectes
 
 ![Les 20 animaux](images/06-animaux.png)
 
-Chaque climat a ses espèces, réparties au hasard. Leur nombre suit la surface de la carte. Chacune a son allure : le lynx marche seul et sans se presser, les lycaons trottent en file, l'écureuil avance par à-coups, les sangliers fouillent en famille.
+Chaque climat a ses espèces, réparties au hasard. Leur nombre suit la surface de la carte. Chacune a son allure, reprise d'études sur les vrais animaux : au pas, une patte arrière se pose, puis la patte avant du même côté. L'éléphant garde toujours un pied au sol, même pressé. L'ours pose toute la plante du pied et se dandine. L'écureuil bondit des deux pattes arrière.
 
 | Climat | Animaux |
 |---|---|
@@ -176,6 +195,18 @@ Chacun a plusieurs attaques : coup de patte, frappe dressé sur les pattes arri�
 Ils courent plus vite que toi, mais se fatiguent en quelques secondes. Les quinze autres fuient : terrier, tronc d'arbre, sable ou grands bonds.
 
 ![Les animaux dans le jeu](images/07-animaux-en-jeu.jpg)
+
+### Les oiseaux
+
+Il y en a 50. Ceux du pays viennent en premier, puis ceux du même continent, et le climat compte aussi. Ils marchent, se perchent, planent ou volent en bande. Ils s'envolent si tu approches trop ou si tu tires. Ils ne font aucun dégât et les balles ne les touchent pas.
+
+![Les 50 oiseaux](images/17-oiseaux.jpg)
+
+### Les insectes
+
+Il y en a 50 aussi, choisis de la même façon : papillons, fourmis en file, cigales sur les troncs, lucioles la nuit, mouches autour des zombies tombés. Il n'y en a presque pas dans le froid. Accroupis-toi pour les voir de près.
+
+![Les 50 insectes](images/18-insectes.jpg)
 
 ## 7. Les ruines, les monuments, les ponts et les véhicules
 
@@ -242,7 +273,7 @@ Le nuage fonctionne à partir de la version 23.4. Avec une version plus ancienne
 | Fichier | Contenu |
 |---|---|
 | `programme-x.y.z.gzl` | Le jeu lui-même : écrans, règles, niveau |
-| `animaux-x.y.z.gzl`, `vegetation-x.y.z.gzl`… | Une bibliothèque : modèles 3D, sons ou terrain |
+| `animaux-x.y.z.gzl`, `oiseaux-x.y.z.gzl`… | Une bibliothèque : modèles 3D, sons ou terrain |
 
 Un fichier abîmé, modifié ou plus ancien est ignoré. Si une mise à jour du programme n'arrive pas à s'ouvrir, le jeu reprend la version livrée avec le lanceur.
 
@@ -272,4 +303,4 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Sons : Pixabay et Mixkit
 - Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT
 
-Les animaux, les objets, les véhicules, les monuments, les passages, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
+Les animaux, les oiseaux, les insectes, les objets, les véhicules, les monuments, les passages, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
