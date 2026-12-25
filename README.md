@@ -60,6 +60,7 @@ Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous
 | 4 | Jour ou nuit, température, pluie en mm et vent en km/h, en direct |
 | 5 | Lancer le jeu principal. Tant qu'il n'est pas livré, le bouton tremble |
 | 6 | Plein écran ou fenêtre |
+| 7 | L'écusson de Sly |
 
 ## 3. Les réglages
 
@@ -93,7 +94,6 @@ Si le jeu saccade, baisse d'abord la qualité (7) : c'est elle qui change le plu
 | 4 | Lieu et météo |
 | 5 | Viseur |
 | 6 | Mini-carte |
-| 7 | L'écusson de Sly |
 
 ### Le lieu
 

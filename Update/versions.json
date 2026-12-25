@@ -68,10 +68,10 @@
   },
   {
    "nom": "programme",
-   "version": "25.0.0",
-   "fichier": "programme-25.0.0.gzl",
-   "octets": 413353,
-   "sha256": "78423ef0e259c63a8c872b8db9262a220d273d0638cc17aab8a7e702d924d0d8"
+   "version": "25.1.0",
+   "fichier": "programme-25.1.0.gzl",
+   "octets": 475954,
+   "sha256": "6d29f1145dda7ca917563e1e469f578bd36b85d4c06b3aa5379f1150855c30d6"
   },
   {
    "nom": "sons",
