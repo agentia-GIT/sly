@@ -25,28 +25,31 @@ Où en est le projet : le jeu principal est en construction. Ce dépôt contient
 
 ## 1. Installer
 
-Il faut Windows 10 ou 11 en 64 bits et environ 580 Mo libres, archive comprise. Une connexion internet sert à charger le quartier et la météo du lieu tiré au hasard, et à chercher les mises à jour.
+Il faut Windows 10 ou 11 en 64 bits et environ 600 Mo libres. Une connexion internet est nécessaire au premier lancement. Elle sert ensuite à charger le quartier et la météo du lieu tiré au hasard, et à chercher les mises à jour.
 
-Le jeu tient en deux archives, à cause de la taille limite de GitHub :
+Un seul fichier suffit :
 
-1. Télécharge [Projet-Msca-1.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-1.zip) (98 Mo) et [Projet-Msca-2.zip](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca-2.zip) (70 Mo).
-2. Extrais-les **dans le même dossier**. Pour chacune : clic droit, **Extraire tout**, puis choisis le même emplacement, par exemple `C:\Jeux`.
-3. Ouvre `Projet-Msca`, puis `Lanceur`, et lance `GZ.exe`.
-4. Dans les réglages, clique sur le nuage : les archives contiennent la version 24.1, le nuage installe les nouveautés (environ 26 Mo).
+1. Télécharge [Projet-Msca.exe](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca.exe) (98 Mo).
+2. Double-clique dessus. Il installe le jeu pour toi seul, sans droits d'administrateur, pose un raccourci sur le bureau et dans le menu Démarrer, puis lance le jeu.
+3. Au premier lancement, le jeu télécharge le reste tout seul (environ 38 Mo) : un trait noir avance en haut de la fenêtre.
 
-Si `GZ.exe` manque ou s'il réclame un fichier `.dll`, les deux archives n'ont pas été extraites au même endroit.
+Tu peux ensuite supprimer `Projet-Msca.exe`.
 
-Le programme n'est pas signé par un éditeur : Windows peut afficher un avertissement au premier lancement. Clique sur **Informations complémentaires**, puis **Exécuter quand même**, seulement si le fichier vient bien de cette page.
+Le programme n'est pas signé par un éditeur : ton navigateur ou Windows peut afficher un avertissement. Clique sur **Informations complémentaires**, puis **Exécuter quand même**, seulement si le fichier vient bien de cette page.
 
-Garde les deux dossiers côte à côte, le second sert aux mises à jour :
+Le jeu se trouve ici. Pour ouvrir ce dossier, copie l'adresse dans la barre de l'Explorateur :
 
 ```
-Projet-Msca
+%LOCALAPPDATA%\Programs\Projet-Msca
 ├─ Lanceur     le jeu (GZ.exe)
-└─ Update      les mises à jour à installer
+└─ Update      les mises à jour à installer à la main
 ```
 
-Le jeu n'a encore été essayé que sous Linux pour cette version. Un souci sous Windows ? Dis-le dans [Issues](https://github.com/agentia-GIT/sly/issues).
+Pour le retirer : **Paramètres** de Windows, **Applications**, **Projet Msca**, **Désinstaller**.
+
+Tu avais déjà une version en archive ? Installe celle-ci, puis supprime l'ancien dossier `Projet-Msca`. Tes réglages et tes bibliothèques sont conservés.
+
+Un souci sous Windows ? Dis-le dans [Issues](https://github.com/agentia-GIT/sly/issues).
 
 ## 2. L'écran d'accueil
 
@@ -250,7 +253,7 @@ Les 50 véhicules vont de 1990 à 2026. Tu croises surtout ceux de la région : 
 
 ## 8. Mettre à jour
 
-Dans les réglages, clique sur le nuage. Le jeu cherche les nouveautés sur ce dépôt, télécharge ce qui est plus récent que ta version, le vérifie et l'installe. Un anneau autour du nuage montre l'avancement.
+Quand une nouveauté est disponible, un point noir apparaît sur l'onglet des réglages et sur le nuage. Clique sur le nuage. Le jeu cherche les nouveautés sur ce dépôt, télécharge ce qui est plus récent que ta version, le vérifie et l'installe. Un anneau autour du nuage et un trait en haut de la fenêtre montrent l'avancement. Si la connexion se coupe, le jeu réessaie, puis reprend là où il s'était arrêté.
 
 | Le nuage devient | Signification |
 |---|---|
@@ -261,21 +264,20 @@ Dans les réglages, clique sur le nuage. Le jeu cherche les nouveautés sur ce d
 | Un cadenas | Un fichier est abîmé ou modifié : il a été refusé |
 | Une croix | L'installation a échoué. Vérifie la place libre sur ton disque |
 
-Le nuage fonctionne à partir de la version 23.4. Avec une version plus ancienne, fais une fois la mise à jour à la main.
+Le nuage fonctionne à partir de la version 23.4. Si ta version est plus ancienne, ou si une mise à jour reste bloquée, installe simplement [Projet-Msca.exe](#1-installer) par-dessus : il remet tout en ordre.
 
 ### À la main
 
 1. Ouvre le dossier [`Update`](Update) de ce dépôt.
 2. Télécharge les fichiers dont le numéro est plus grand que celui affiché dans tes réglages.
-3. Pose-les dans ton dossier `Update`, à côté du dossier `Lanceur`, sans les renommer.
-4. Lance `GZ.exe` : le jeu les vérifie et les installe tout seul.
+3. Dans les réglages, clique sur le dossier (5) et choisis-les. Tu peux aussi les poser dans ton dossier `Update`, sans les renommer, puis relancer le jeu.
 
 | Fichier | Contenu |
 |---|---|
 | `programme-x.y.z.gzl` | Le jeu lui-même : écrans, règles, niveau |
 | `animaux-x.y.z.gzl`, `oiseaux-x.y.z.gzl`… | Une bibliothèque : modèles 3D, sons ou terrain |
 
-Un fichier abîmé, modifié ou plus ancien est ignoré. Si une mise à jour du programme n'arrive pas à s'ouvrir, le jeu reprend la version livrée avec le lanceur.
+Un fichier abîmé, modifié ou plus ancien est ignoré. Si une mise à jour du programme n'arrive pas à s'ouvrir trois fois de suite, le jeu reprend la version installée au départ. Un nouveau clic sur le nuage la réessaie.
 
 Le fichier [`versions.json`](Update/versions.json) donne les versions en cours et l'empreinte SHA-256 de chaque fichier.
 
@@ -283,14 +285,17 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 
 | Problème | Solution |
 |---|---|
-| `GZ.exe` manque ou réclame un fichier `.dll` | Extrais les deux archives dans le même dossier |
+| Une erreur ou un fichier `.dll` manquant au lancement | Relance `Projet-Msca.exe` : il répare l'installation |
+| Le téléchargement du premier lancement s'arrête | Vérifie la connexion internet, puis clique sur le nuage dans les réglages |
 | Windows bloque le lancement | Voir [Installer](#1-installer) |
 | Le jeu saccade | Baisse la qualité, puis le nombre de zombies |
 | Pas de météo | Vérifie la connexion internet |
 | Toujours le même terrain | Le quartier n'a pas pu être chargé : vérifie la connexion internet, puis relance une partie |
 | Le nuage reste barré | Vérifie la connexion internet, ou fais la mise à jour [à la main](#à-la-main) |
-| La mise à jour à la main ne s'installe pas | Vérifie que `Update` est à côté de `Lanceur`, que le fichier n'a pas été renommé et que son numéro est plus grand |
+| Le jeu reste sur la même version après chaque mise à jour | Installe [Projet-Msca.exe](#1-installer) par-dessus |
+| La mise à jour à la main ne s'installe pas | Vérifie que le fichier n'a pas été renommé et que son numéro est plus grand |
 | La souris reste bloquée dans le jeu | Appuie sur Échap |
+| Le curseur de Windows reste visible en jeu | Installe la version 25.2 ou plus récente, puis clique une fois dans le jeu |
 | Autre chose | Décris-le dans [Issues](https://github.com/agentia-GIT/sly/issues), avec la version du programme et ta carte graphique |
 
 ## 10. Crédits
@@ -301,6 +306,6 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Terrain de secours : IGN, BD TOPO et RGE ALTI, Licence Ouverte
 - Météo : [Open-Meteo](https://open-meteo.com), CC BY 4.0
 - Sons : Pixabay et Mixkit
-- Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT
+- Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT. Installateur : NSIS et 7-Zip
 
 Les animaux, les oiseaux, les insectes, les objets, les véhicules, les monuments, les passages, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
