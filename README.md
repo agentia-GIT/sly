@@ -275,6 +275,7 @@ Le nuage fonctionne à partir de la version 23.4. Si ta version est plus ancienn
 | Fichier | Contenu |
 |---|---|
 | `programme-x.y.z.gzl` | Le jeu lui-même : écrans, règles, niveau |
+| `0-programme-x.y.z.gzl` | Le même, réservé au nuage : il débloque les versions 25.1 et antérieures. Inutile à la main |
 | `animaux-x.y.z.gzl`, `oiseaux-x.y.z.gzl`… | Une bibliothèque : modèles 3D, sons ou terrain |
 
 Un fichier abîmé, modifié ou plus ancien est ignoré. Si une mise à jour du programme n'arrive pas à s'ouvrir trois fois de suite, le jeu reprend la version installée au départ. Un nouveau clic sur le nuage la réessaie.

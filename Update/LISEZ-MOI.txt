@@ -6,6 +6,7 @@ Si une mise à jour reste bloquée : installe Projet-Msca.exe par-dessus, il rem
 À la main : pose les fichiers .gzl dans TON dossier Update, à côté du dossier Lanceur, sans les renommer ni les ouvrir. Lance ensuite GZ.exe : le jeu les contrôle et les installe tout seul.
 
 programme-x.y.z.gzl  : le jeu lui-même (écrans, règles, niveau)
+0-programme-x.y.z.gzl : le même, réservé au nuage pour débloquer les versions 25.1 et plus anciennes
 animaux, oiseaux, insectes, equipement_energies, monuments, passages, vehicules, objets, vegetation, cloture, terrain, sons, heroine, zombie : les bibliothèques
 
 - Seuls les fichiers plus récents que ta version servent à quelque chose.
