@@ -1,4 +1,5 @@
 *.exe
+!Lanceur/Projet-Msca.exe
 *.pem
 secret_maitre*
 Bibliotheques_prive/

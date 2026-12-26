@@ -1,7 +1,7 @@
 {
  "jeu": "Projet Msca",
  "date": "2026-12-26",
- "lanceur": "24.1.0",
+ "lanceur": "25.2.1",
  "fichiers": [
   {
    "nom": "animaux",
@@ -68,10 +68,10 @@
   },
   {
    "nom": "programme",
-   "version": "25.2.0",
-   "fichier": "programme-25.2.0.gzl",
-   "octets": 477574,
-   "sha256": "494beb4608e2a62057aa6c5ff1ec4a2fbb994b0bc95390c406ff5636a31f89fa"
+   "version": "25.2.1",
+   "fichier": "programme-25.2.1.gzl",
+   "octets": 477790,
+   "sha256": "7d002dcf5c3680c58c3b84fac60680ad1dfb48103241fabf0bbf44939a7f229f"
   },
   {
    "nom": "sons",
