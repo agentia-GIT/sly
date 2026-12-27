@@ -1,6 +1,6 @@
 # Sly : Projet Msca
 
-Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation, les animaux, les oiseaux et les insectes suivent son climat, sous un ciel de fin du monde.
+Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver et son fusil à pompe, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation, les animaux, les oiseaux et les insectes suivent son climat, sous un ciel de fin du monde.
 
 Gratuit : ni vente, ni don, ni publicité.
 
@@ -31,7 +31,7 @@ Un seul fichier suffit :
 
 1. Télécharge [Projet-Msca.exe](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca.exe) (98 Mo).
 2. Double-clique dessus. Il installe le jeu pour toi seul, sans droits d'administrateur, pose un raccourci sur le bureau et dans le menu Démarrer, puis lance le jeu.
-3. Au premier lancement, le jeu télécharge le reste tout seul (environ 38 Mo) : un trait noir avance en haut de la fenêtre.
+3. Au premier lancement, le jeu télécharge le reste tout seul (environ 40 Mo) : un trait noir avance en haut de la fenêtre.
 
 Tu peux ensuite supprimer `Projet-Msca.exe`.
 
@@ -131,6 +131,8 @@ Le nombre de particules baisse avec la qualité.
 | Se déplacer | Flèches | Stick gauche |
 | Regarder, viser | Souris | Stick droit |
 | Tirer | Clic gauche | RT |
+| Changer d'arme | Molette de la souris | Y |
+| Recharger le fusil | R, ou tout seul après un moment | X |
 | Courir | Ctrl droit | Clic du stick gauche |
 | Sauter | Espace | A |
 | S'accroupir | Alt Gr | B |
@@ -138,15 +140,28 @@ Le nombre de particules baisse avec la qualité.
 
 Le saut change si Sly est arrêtée ou en mouvement : en courant, elle plonge et roule. Elle dégaine toute seule quand un danger approche.
 
+### Les deux armes
+
+![Le fusil à l'épaule, en main, en joue, puis rechargé](images/20-armes.jpg)
+
+| | Revolver | Fusil à pompe |
+|---|---|---|
+| Au départ | 50 balles | 20 cartouches, dont 6 dans le fusil |
+| Zombie | Une balle dans la tête, sinon de 1 à 10 | 2 coups |
+| Portée | 80 m | 45 m, en gerbe : plusieurs zombies peuvent être touchés d'un coup |
+| Cadence | Rapide | Une cartouche par seconde environ, le temps de pomper |
+
+Quand Sly tient le revolver, le fusil est à son épaule gauche. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin.
+
 ### La mini-carte
 
 <img src="images/04-mini-carte.png" width="300" alt="Mini-carte vue d'avion">
 
-La carte tourne avec Sly : ce qui est devant elle est toujours en haut. Le trait blanc est la limite de la zone. Une croix marque une caisse de vie (+50), les balles marquent des munitions (+25). Les zombies et les animaux n'y figurent pas.
+La carte tourne avec Sly : ce qui est devant elle est toujours en haut. Le trait blanc est la limite de la zone. Une croix marque une caisse de vie (+50), les balles marquent des munitions (+25 balles et +6 cartouches). Les zombies et les animaux n'y figurent pas.
 
 ### Survivre
 
-- Un zombie te repère à moins de 10 mètres. Une balle dans la tête suffit, sinon il en faut de 1 à 10.
+- Un zombie te repère à moins de 10 mètres. Au revolver, une balle dans la tête suffit, sinon il en faut de 1 à 10. Au fusil, deux coups.
 - Monte sur une voiture ou un conteneur : au-dessus de 1,15 m, les zombies ne t'atteignent plus. Les grands animaux, eux, montent plus haut.
 - Un vent de face te ralentit, un vent fort de côté te pousse.
 - Les bâtiments en ruine s'ouvrent par une porte ou une brèche. On peut aussi tirer par les fenêtres.
@@ -181,7 +196,7 @@ Chaque climat a ses espèces, réparties au hasard. Leur nombre suit la surface 
 | Tropical humide | Dendrobate, **jaguar** |
 | Montagnard | Salamandre, marmotte, chamois |
 
-Seuls les cinq en gras attaquent et peuvent être tués. Une balle dans la tête compte pour trois.
+Seuls les cinq en gras attaquent et peuvent être tués. Une balle dans la tête compte pour trois, une cartouche bien placée aussi.
 
 | Animal | Avant d'attaquer | Balles | Dégâts par coup |
 |---|---|---|---|
