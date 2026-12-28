@@ -151,7 +151,7 @@ Le saut change si Sly est arrêtée ou en mouvement : en courant, elle plonge et
 | Portée | 80 m | 45 m, en gerbe : plusieurs zombies peuvent être touchés d'un coup |
 | Cadence | Rapide | Une cartouche par seconde environ, le temps de pomper |
 
-Quand Sly tient le revolver, le fusil est à son épaule gauche. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin.
+Quand Sly tient le revolver, le fusil est à son épaule gauche. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin. Un zombie abattu est projeté en arrière avant de tomber, plus loin au fusil qu'au revolver.
 
 ### La mini-carte
 
