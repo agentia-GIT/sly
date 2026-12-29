@@ -1,14 +1,14 @@
 {
  "jeu": "Projet Msca",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "lanceur": "25.2.2",
  "fichiers": [
   {
    "nom": "0-programme",
-   "version": "25.3.1",
-   "fichier": "0-programme-25.3.1.gzl",
-   "octets": 488780,
-   "sha256": "e1cc42878cd23bee1df67f17ab6107d8ba3526d0aa5aaa654b5760d2e993df89"
+   "version": "26.0.0",
+   "fichier": "0-programme-26.0.0.gzl",
+   "octets": 500806,
+   "sha256": "6a1e1595d800f9228d0235f17415a42d5f6dbf45f91356e4e01ce349851561f6"
   },
   {
    "nom": "animaux",
@@ -54,10 +54,10 @@
   },
   {
    "nom": "objets",
-   "version": "2.0.0",
-   "fichier": "objets-2.0.0.gzl",
-   "octets": 2879743,
-   "sha256": "94349c538fc2c98fc99ba168c61b2d210666952af61053afe611155821918d7f"
+   "version": "2.1.0",
+   "fichier": "objets-2.1.0.gzl",
+   "octets": 3899572,
+   "sha256": "145972bc2a015eac3ebd5edad083603d0cb9babcc7933bcff786b8da279362c9"
   },
   {
    "nom": "oiseaux",
@@ -75,10 +75,10 @@
   },
   {
    "nom": "programme",
-   "version": "25.3.1",
-   "fichier": "programme-25.3.1.gzl",
-   "octets": 488778,
-   "sha256": "3c5a0e538c3c107b754490825827d539412e5cd00652dc77544856d667caf6df"
+   "version": "26.0.0",
+   "fichier": "programme-26.0.0.gzl",
+   "octets": 500804,
+   "sha256": "c481fcdc5f2611d883717d4b0b3607e47bc82474577e36dc9173c59e4f02b601"
   },
   {
    "nom": "sons",

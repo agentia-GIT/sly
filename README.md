@@ -124,6 +124,15 @@ La fumée couvre le ciel, des villes mortes se découpent à l'horizon et quelqu
 
 Le nombre de particules baisse avec la qualité.
 
+### La lumière
+
+![Pluie, tir de nuit, incendie, neige, et une cabine avant et après](images/21-image-et-casse.jpg)
+
+- L'image va du noir profond au blanc, sans aucune couleur.
+- Les tirs, les incendies et les éclairs éclairent vraiment le décor, et les obstacles font de l'ombre.
+- Quand il pleut dans le lieu réel, la terre fonce, des flaques se forment et tout s'y reflète.
+- Si le jeu passe sous 45 images par seconde, il retire de lui-même les effets les plus lourds.
+
 ### Les commandes
 
 | Action | Clavier et souris | Manette Xbox |
@@ -152,6 +161,10 @@ Le saut change si Sly est arrêtée ou en mouvement : en courant, elle plonge et
 | Cadence | Rapide | Une cartouche par seconde environ, le temps de pomper |
 
 Quand Sly tient le revolver, le fusil est à son épaule gauche. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin. Un zombie abattu est projeté en arrière avant de tomber, plus loin au fusil qu'au revolver.
+
+### Casser le décor
+
+Les balles et les cartouches font sauter des éclats et de la poussière là où elles touchent. Seize objets légers se brisent en morceaux : palettes, fûts, cabines, abribus, bancs, barrières en béton, réfrigérateurs… Il faut de 2 à 6 balles selon la matière. Un objet brisé ne protège plus. Tout est réparé quand tu recommences le niveau.
 
 ### La mini-carte
 
@@ -304,7 +317,7 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 | Une erreur ou un fichier `.dll` manquant au lancement | Relance `Projet-Msca.exe` : il répare l'installation |
 | Le téléchargement du premier lancement s'arrête | Vérifie la connexion internet, puis clique sur le nuage dans les réglages |
 | Windows bloque le lancement | Voir [Installer](#1-installer) |
-| Le jeu saccade | Baisse la qualité, puis le nombre de zombies |
+| Le jeu saccade | Baisse la qualité, puis la résolution, puis le nombre de zombies |
 | Pas de météo | Vérifie la connexion internet |
 | Toujours le même terrain | Le quartier n'a pas pu être chargé : vérifie la connexion internet, puis relance une partie |
 | Le nuage reste barré | Vérifie la connexion internet, ou fais la mise à jour [à la main](#à-la-main) |
@@ -322,6 +335,6 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Terrain de secours : IGN, BD TOPO et RGE ALTI, Licence Ouverte
 - Météo : [Open-Meteo](https://open-meteo.com), CC BY 4.0
 - Sons : Pixabay et Mixkit
-- Moteur 3D : three.js, licence MIT. Fenêtre du lanceur : Electron, licence MIT. Installateur : NSIS et 7-Zip
+- Moteur 3D : three.js, licence MIT. Une partie des objets : Blender, logiciel libre. Fenêtre du lanceur : Electron, licence MIT. Installateur : NSIS et 7-Zip
 
 Les animaux, les oiseaux, les insectes, les objets, les véhicules, les monuments, les passages, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.
