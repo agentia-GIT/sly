@@ -5,17 +5,17 @@
  "fichiers": [
   {
    "nom": "0-programme",
-   "version": "26.0.0",
-   "fichier": "0-programme-26.0.0.gzl",
-   "octets": 500806,
-   "sha256": "6a1e1595d800f9228d0235f17415a42d5f6dbf45f91356e4e01ce349851561f6"
+   "version": "27.0.0",
+   "fichier": "0-programme-27.0.0.gzl",
+   "octets": 511999,
+   "sha256": "2061ca1dd02104f8542a112cf1030d3145b92183c841a6dd89b05bda94a3da5e"
   },
   {
    "nom": "animaux",
-   "version": "3.1.0",
-   "fichier": "animaux-3.1.0.gzl",
-   "octets": 2225700,
-   "sha256": "419680b914a1b454fdc21a9cdf0f1212e773dc0220b660e39606431b447518f2"
+   "version": "4.0.0",
+   "fichier": "animaux-4.0.0.gzl",
+   "octets": 2735264,
+   "sha256": "3f6ceaa295e30b1d7c25d8c73be9f07773e943ac529010f6717881f013320a5d"
   },
   {
    "nom": "cloture",
@@ -26,10 +26,10 @@
   },
   {
    "nom": "equipement_energies",
-   "version": "2.0.0",
-   "fichier": "equipement_energies-2.0.0.gzl",
-   "octets": 3259509,
-   "sha256": "cf0e0f122ea9b6bad80c637e2a85609c62058d1134131b4af882eb06aca7e3cf"
+   "version": "3.0.0",
+   "fichier": "equipement_energies-3.0.0.gzl",
+   "octets": 6679898,
+   "sha256": "eaa3f1a5618ca3965bcf47f62cb20da6cae551a79798deaa333e87efed82ed1f"
   },
   {
    "nom": "heroine",
@@ -47,17 +47,17 @@
   },
   {
    "nom": "monuments",
-   "version": "2.0.0",
-   "fichier": "monuments-2.0.0.gzl",
-   "octets": 15946395,
-   "sha256": "c758ae2d57785f5b4f5d72390b49a446dcd124388da202bbda728719005cd1d9"
+   "version": "3.0.0",
+   "fichier": "monuments-3.0.0.gzl",
+   "octets": 24939001,
+   "sha256": "227d31bef01faf61f400f2e11d672e4dcec8fe3ded01a6045cd7c27e3b746368"
   },
   {
    "nom": "objets",
-   "version": "2.1.0",
-   "fichier": "objets-2.1.0.gzl",
-   "octets": 3899572,
-   "sha256": "145972bc2a015eac3ebd5edad083603d0cb9babcc7933bcff786b8da279362c9"
+   "version": "3.0.0",
+   "fichier": "objets-3.0.0.gzl",
+   "octets": 7378785,
+   "sha256": "c31662143ab40a30ef932c9fceb1953452a5a297dc2401c8d8c58d68f45b0931"
   },
   {
    "nom": "oiseaux",
@@ -68,17 +68,17 @@
   },
   {
    "nom": "passages",
-   "version": "1.0.0",
-   "fichier": "passages-1.0.0.gzl",
-   "octets": 5150239,
-   "sha256": "fd08b156e419f5b80c2d25b81dd3479c457009e8c88d709c856e14bd278fd1c8"
+   "version": "2.0.0",
+   "fichier": "passages-2.0.0.gzl",
+   "octets": 9267733,
+   "sha256": "2f3e2506b034433b01fd2c54dd37c0283af41b15450b271336febbadb9d0340a"
   },
   {
    "nom": "programme",
-   "version": "26.0.0",
-   "fichier": "programme-26.0.0.gzl",
-   "octets": 500804,
-   "sha256": "c481fcdc5f2611d883717d4b0b3607e47bc82474577e36dc9173c59e4f02b601"
+   "version": "27.0.0",
+   "fichier": "programme-27.0.0.gzl",
+   "octets": 511997,
+   "sha256": "dfe98fe0822ae579f0e388b2a18c935b12e040ec270fe240d0c730fe09e13aaa"
   },
   {
    "nom": "sons",
@@ -103,17 +103,17 @@
   },
   {
    "nom": "vehicules",
-   "version": "1.0.0",
-   "fichier": "vehicules-1.0.0.gzl",
-   "octets": 3391219,
-   "sha256": "01962ea771c07158938782c7ae0d3cdf45fe44618883e77a4fe0183d08be014e"
+   "version": "2.0.0",
+   "fichier": "vehicules-2.0.0.gzl",
+   "octets": 7219115,
+   "sha256": "11b609b96dc6d5d4e5114d3f18f082c12f0458cf77c5db4ea0da1ee1c4588763"
   },
   {
    "nom": "zombie",
-   "version": "1.0.0",
-   "fichier": "zombie-1.0.0.gzl",
-   "octets": 2241093,
-   "sha256": "4e9975d3a6caf569767335e76723709af9fe6ee270acc3ce22959cb5a72d0185"
+   "version": "2.0.0",
+   "fichier": "zombie-2.0.0.gzl",
+   "octets": 2875989,
+   "sha256": "a8594acd93d4fcd7773bb09400e9007dddc36cf373533ff0d506bf363227c51e"
   }
  ]
 }
