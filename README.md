@@ -6,7 +6,7 @@ Gratuit : ni vente, ni don, ni publicité.
 
 [Télécharger](#1-installer) · [Site web](https://www.projetmsca.eu) · [Vidéos](https://www.youtube.com/@ProjetMsca)
 
-![Le jeu : Sly, un lion et des zombies devant une centrale à charbon en ruine](images/03-en-jeu.png)
+![Le jeu : une dizaine de zombies et un lion avancent vers Sly, devant une centrale à charbon en ruine](images/03-en-jeu.png)
 
 Où en est le projet : le jeu principal est en construction. Ce dépôt contient le programme prêt à lancer, ses mises à jour et ce guide. Il ne contient pas le code source.
 
@@ -31,7 +31,7 @@ Un seul fichier suffit :
 
 1. Télécharge [Projet-Msca.exe](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca.exe) (98 Mo).
 2. Double-clique dessus. Il installe le jeu pour toi seul, sans droits d'administrateur, pose un raccourci sur le bureau et dans le menu Démarrer, puis lance le jeu.
-3. Au premier lancement, le jeu télécharge le reste tout seul (environ 40 Mo) : un trait noir avance en haut de la fenêtre.
+3. Au premier lancement, le jeu télécharge le reste tout seul (environ 80 Mo) : un trait noir avance en haut de la fenêtre.
 
 Tu peux ensuite supprimer `Projet-Msca.exe`.
 
@@ -126,11 +126,13 @@ Le nombre de particules baisse avec la qualité.
 
 ### La lumière
 
-![Pluie, tir de nuit, incendie, neige, et une cabine avant et après](images/21-image-et-casse.jpg)
+![Pluie, tir de nuit, voiture en feu, neige, et une cabine avant et après](images/21-image-et-casse.jpg)
 
 - L'image va du noir profond au blanc, sans aucune couleur.
 - Les tirs, les incendies et les éclairs éclairent vraiment le décor, et les obstacles font de l'ombre.
 - Quand il pleut dans le lieu réel, la terre fonce, des flaques se forment et tout s'y reflète.
+- En course et en plongeon, les bords de l'image filent légèrement. Sly reste nette.
+- Les transformateurs, les pylônes et les feux abîmés crachent des étincelles quand tu passes près d'eux.
 - Si le jeu passe sous 45 images par seconde, il retire de lui-même les effets les plus lourds.
 
 ### Les commandes
@@ -172,9 +174,18 @@ Les balles et les cartouches font sauter des éclats et de la poussière là où
 
 La carte tourne avec Sly : ce qui est devant elle est toujours en haut. Le trait blanc est la limite de la zone. Une croix marque une caisse de vie (+50), les balles marquent des munitions (+25 balles et +6 cartouches). Les zombies et les animaux n'y figurent pas.
 
+### Les zombies
+
+![Six zombies : un cri, une marche les bras tendus, des côtes à nu, une horde de nuit, des cheveux trempés par la pluie](images/22-zombies.jpg)
+
+Aucun ne ressemble au suivant. Certains ont une chemise en lambeaux, les côtes à nu, un bras arraché ou des cheveux qui cachent le visage. Leur mâchoire pend, leur tête tressaute, et tes balles laissent des plaies là où elles touchent. La nuit, leurs yeux luisent de loin.
+
+- Un zombie te voit à moins de 10 mètres. Il crie, puis il vient.
+- Un coup de feu s'entend à 30 mètres, 34 pour le fusil. Ceux qui l'entendent se tournent et marchent vers le bruit pendant une dizaine de secondes. Tire, puis change de place.
+
 ### Survivre
 
-- Un zombie te repère à moins de 10 mètres. Au revolver, une balle dans la tête suffit, sinon il en faut de 1 à 10. Au fusil, deux coups.
+- Au revolver, une balle dans la tête suffit, sinon il en faut de 1 à 10. Au fusil, deux coups.
 - Monte sur une voiture ou un conteneur : au-dessus de 1,15 m, les zombies ne t'atteignent plus. Les grands animaux, eux, montent plus haut.
 - Un vent de face te ralentit, un vent fort de côté te pousse.
 - Les bâtiments en ruine s'ouvrent par une porte ou une brèche. On peut aussi tirer par les fenêtres.
@@ -196,6 +207,8 @@ Appuie sur Échap. Tout se fige : Sly, les zombies, les animaux, la pluie, les n
 ## 6. Les animaux, les oiseaux et les insectes
 
 ![Les 20 animaux](images/06-animaux.png)
+
+Eux aussi ont souffert : les flancs sont creux, les côtes se voient, le poil manque par plaques et la boue sèche sur les pattes. La pluie trempe leur pelage. La nuit, leurs yeux renvoient la lumière.
 
 Chaque climat a ses espèces, réparties au hasard. Leur nombre suit la surface de la carte. Chacune a son allure, reprise d'études sur les vrais animaux : au pas, une patte arrière se pose, puis la patte avant du même côté. L'éléphant garde toujours un pied au sol, même pressé. L'ours pose toute la plante du pied et se dandine. L'écureuil bondit des deux pattes arrière.
 
@@ -241,7 +254,7 @@ Il y en a 50 aussi, choisis de la même façon : papillons, fourmis en file, cig
 
 ## 7. Les ruines, les monuments, les ponts et les véhicules
 
-Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Les dégâts changent à chaque partie.
+Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Aux façades pendent des volets, des gouttières, des câbles et des balcons tordus. Les dégâts changent à chaque partie.
 
 ![Bâtiments en ruine](images/09-ruines.jpg)
 
@@ -275,7 +288,7 @@ De grandes installations à l'abandon servent de repères de loin. Il en existe 
 
 Les 50 véhicules vont de 1990 à 2026. Tu croises surtout ceux de la région : camions décorés au Pakistan, bus à étage au Royaume-Uni. Les modèles sont génériques, sans marque.
 
-![Un camion décoré et un bus à étage dans le jeu](images/13-vehicules-en-jeu.jpg)
+![Un minibus, un camion-citerne et des voitures à l'abandon dans le jeu](images/13-vehicules-en-jeu.jpg)
 
 ![Les 50 véhicules, leur pays et leur année](images/14-vehicules.jpg)
 
@@ -335,6 +348,6 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Terrain de secours : IGN, BD TOPO et RGE ALTI, Licence Ouverte
 - Météo : [Open-Meteo](https://open-meteo.com), CC BY 4.0
 - Sons : Pixabay et Mixkit
-- Moteur 3D : three.js, licence MIT. Une partie des objets : Blender, logiciel libre. Fenêtre du lanceur : Electron, licence MIT. Installateur : NSIS et 7-Zip
+- Moteur 3D : three.js, licence MIT. Finition des objets, des véhicules, des monuments et des animaux : Blender, logiciel libre. Fenêtre du lanceur : Electron, licence MIT. Installateur : NSIS et 7-Zip
 
 Les animaux, les oiseaux, les insectes, les objets, les véhicules, les monuments, les passages, les ruines, les centrales et la végétation ont été créés pour ce projet. Lettrage des tags : Permanent Marker, Saira Stencil One et Staatliches, polices libres.

@@ -5,10 +5,10 @@
  "fichiers": [
   {
    "nom": "0-programme",
-   "version": "27.0.0",
-   "fichier": "0-programme-27.0.0.gzl",
-   "octets": 511999,
-   "sha256": "2061ca1dd02104f8542a112cf1030d3145b92183c841a6dd89b05bda94a3da5e"
+   "version": "27.0.1",
+   "fichier": "0-programme-27.0.1.gzl",
+   "octets": 512009,
+   "sha256": "443b3022517dd117be534fa7b57c723b87c82e860c56da6e6d4b8fbdb2ca3b63"
   },
   {
    "nom": "animaux",
@@ -75,10 +75,10 @@
   },
   {
    "nom": "programme",
-   "version": "27.0.0",
-   "fichier": "programme-27.0.0.gzl",
-   "octets": 511997,
-   "sha256": "dfe98fe0822ae579f0e388b2a18c935b12e040ec270fe240d0c730fe09e13aaa"
+   "version": "27.0.1",
+   "fichier": "programme-27.0.1.gzl",
+   "octets": 512007,
+   "sha256": "b113081ffe6e93de02ab873774a1a394c3faa8273ef0babf1967828c8cd46813"
   },
   {
    "nom": "sons",
