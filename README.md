@@ -1,6 +1,6 @@
 # Sly : Projet Msca
 
-Jeu de survie à la troisième personne, en noir, blanc et gris. Sly, seule avec son revolver et son fusil à pompe, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation, les animaux, les oiseaux et les insectes suivent son climat, sous un ciel de fin du monde.
+Jeu de survie à la troisième personne, en noir, blanc et gris. Une seule couleur : le rouge du sang. Sly, seule avec son revolver et son fusil à pompe, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation, les animaux, les oiseaux et les insectes suivent son climat, sous un ciel de fin du monde.
 
 Gratuit : ni vente, ni don, ni publicité.
 
@@ -31,7 +31,7 @@ Un seul fichier suffit :
 
 1. Télécharge [Projet-Msca.exe](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca.exe) (98 Mo).
 2. Double-clique dessus. Il installe le jeu pour toi seul, sans droits d'administrateur, pose un raccourci sur le bureau et dans le menu Démarrer, puis lance le jeu.
-3. Au premier lancement, le jeu télécharge le reste tout seul (environ 80 Mo) : un trait noir avance en haut de la fenêtre.
+3. Au premier lancement, le jeu télécharge le reste tout seul (environ 85 Mo) : un trait noir avance en haut de la fenêtre.
 
 Tu peux ensuite supprimer `Projet-Msca.exe`.
 
@@ -126,9 +126,11 @@ Le nombre de particules baisse avec la qualité.
 
 ### La lumière
 
-![Pluie, tir de nuit, voiture en feu, neige, et une cabine avant et après](images/21-image-et-casse.jpg)
+![Pluie, tir de nuit, voiture en feu et neige](images/21-image-et-casse.jpg)
 
-- L'image va du noir profond au blanc, sans aucune couleur.
+- L'image va du noir profond au blanc. La seule couleur est le rouge du sang, sur les zombies et les animaux touchés, puis au sol.
+- Le soleil et la lune donnent de vraies ombres au décor, et la brume a une vraie épaisseur, plus dense près du sol.
+- La pluie et la neige tombent en gouttes et en flocons, avec leurs éclaboussures au sol.
 - Les tirs, les incendies et les éclairs éclairent vraiment le décor, et les obstacles font de l'ombre.
 - Quand il pleut dans le lieu réel, la terre fonce, des flaques se forment et tout s'y reflète.
 - En course et en plongeon, les bords de l'image filent légèrement. Sly reste nette.
@@ -150,6 +152,23 @@ Le nombre de particules baisse avec la qualité.
 | Pause | Échap | Start |
 
 Le saut change si Sly est arrêtée ou en mouvement : en courant, elle plonge et roule. Elle dégaine toute seule quand un danger approche.
+
+### Marcher, monter, grimper
+
+![Sly pose les mains sur le toit, s'appuie sur les coudes, passe la jambe, puis se relève](images/23-grimper.jpg)
+
+Il n'y a aucune touche à retenir : avance vers l'objet.
+
+| Hauteur | Ce que fait Sly |
+|---|---|
+| Une marche, un trottoir | Elle passe sans ralentir |
+| Jusqu'à 1 m environ | Elle monte toute seule |
+| Jusqu'à 1,50 m environ | Elle s'appuie, pose le coude, passe la jambe et se relève dessus |
+| Plus haut | Il faut trouver un autre appui, une voiture par exemple |
+
+Quand tu ne touches à rien, elle attend à sa façon : elle regarde autour d'elle, tape du pied, met la main sur la hanche ou rajuste sa casquette. Le moindre mouvement l'interrompt.
+
+Elle traverse les vraies ouvertures : portes, brèches, arches, conteneurs ouverts. Elle ne passe pas à travers un mur.
 
 ### Les deux armes
 
@@ -176,9 +195,9 @@ La carte tourne avec Sly : ce qui est devant elle est toujours en haut. Le trait
 
 ### Les zombies
 
-![Six zombies : un cri, une marche les bras tendus, des côtes à nu, une horde de nuit, des cheveux trempés par la pluie](images/22-zombies.jpg)
+![Un zombie de près, un groupe de nuit, une horde sous l'orage, des cheveux qui cachent un visage](images/22-zombies.jpg)
 
-Aucun ne ressemble au suivant. Certains ont une chemise en lambeaux, les côtes à nu, un bras arraché ou des cheveux qui cachent le visage. Leur mâchoire pend, leur tête tressaute, et tes balles laissent des plaies là où elles touchent. La nuit, leurs yeux luisent de loin.
+Aucun ne ressemble au suivant. Certains ont une chemise en lambeaux, les côtes à nu, un bras arraché ou des cheveux qui cachent le visage. Leur mâchoire pend, leur tête tressaute, et tes balles laissent des plaies rouges là où elles touchent. La nuit, leurs yeux luisent de loin.
 
 - Un zombie te voit à moins de 10 mètres. Il crie, puis il vient.
 - Un coup de feu s'entend à 30 mètres, 34 pour le fusil. Ceux qui l'entendent se tournent et marchent vers le bruit pendant une dizaine de secondes. Tire, puis change de place.
@@ -186,7 +205,7 @@ Aucun ne ressemble au suivant. Certains ont une chemise en lambeaux, les côtes 
 ### Survivre
 
 - Au revolver, une balle dans la tête suffit, sinon il en faut de 1 à 10. Au fusil, deux coups.
-- Monte sur une voiture ou un conteneur : au-dessus de 1,15 m, les zombies ne t'atteignent plus. Les grands animaux, eux, montent plus haut.
+- Grimpe sur une voiture : au-dessus de 1,15 m, les zombies ne t'atteignent plus. Les grands animaux, eux, montent plus haut.
 - Un vent de face te ralentit, un vent fort de côté te pousse.
 - Les bâtiments en ruine s'ouvrent par une porte ou une brèche. On peut aussi tirer par les fenêtres.
 - Accroupie, tu approches les animaux de plus près.
@@ -254,15 +273,21 @@ Il y en a 50 aussi, choisis de la même façon : papillons, fourmis en file, cig
 
 ## 7. Les ruines, les monuments, les ponts et les véhicules
 
-Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Aux façades pendent des volets, des gouttières, des câbles et des balcons tordus. Les dégâts changent à chaque partie.
+Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Aux façades pendent des volets, des gouttières, des câbles et des balcons tordus. Les dégâts changent à chaque partie. Depuis la version 28, il y a deux fois plus d'objets sur la carte.
 
 ![Bâtiments en ruine](images/09-ruines.jpg)
+
+### Les plantes
+
+Les 92 arbres et arbustes ont de vraies feuilles, une écorce et un port propres à leur espèce. Le feuillage laisse passer la lumière et bouge avec le vent du lieu.
+
+![Forêt tropicale, savane, garrigue et brouillard](images/24-nature.jpg)
 
 ### Les monuments
 
 Chaque zone compte au moins un monument, visible dès le départ dans la plupart des cas. Le premier vient presque toujours du pays où tu te trouves : chacun des 198 pays du jeu en a au moins un, et certains modèles servent à plusieurs pays. Tu peux entrer dans ceux qui sont ouverts et monter leurs marches.
 
-![Six monuments dans le jeu](images/11-monuments-en-jeu.jpg)
+![Quatre monuments dans le jeu](images/11-monuments-en-jeu.jpg)
 
 Il y en a 100. Ce sont des interprétations réduites et simplifiées, pas des copies.
 
@@ -272,7 +297,7 @@ Il y en a 100. Ce sont des interprétations réduites et simplifiées, pas des c
 
 Il en existe 50 : ponts, viaducs, barrages, écluses, tunnels, gués, bacs, passerelles, poste-frontière. Eux aussi suivent le pays, et chacun des 198 pays en a au moins un. Quand le quartier a une rivière, l'ouvrage est posé en travers ; sinon, il se trouve dans un creux du terrain ou au bord d'une route.
 
-![Six passages dans le jeu](images/15-passages-en-jeu.jpg)
+![Quatre passages dans le jeu](images/15-passages-en-jeu.jpg)
 
 Tu peux monter sur la plupart de ceux qui ont une rampe. Beaucoup sont coupés au milieu.
 
@@ -288,7 +313,7 @@ De grandes installations à l'abandon servent de repères de loin. Il en existe 
 
 Les 50 véhicules vont de 1990 à 2026. Tu croises surtout ceux de la région : camions décorés au Pakistan, bus à étage au Royaume-Uni. Les modèles sont génériques, sans marque.
 
-![Un minibus, un camion-citerne et des voitures à l'abandon dans le jeu](images/13-vehicules-en-jeu.jpg)
+![Des voitures et un camion à l'abandon dans le jeu](images/13-vehicules-en-jeu.jpg)
 
 ![Les 50 véhicules, leur pays et leur année](images/14-vehicules.jpg)
 
@@ -342,7 +367,7 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 
 ## 10. Crédits
 
-- Personnages et animations humaines : Mixamo
+- Corps et visage de Sly : MakeHuman (CC0). Zombies, habits et animations humaines : Mixamo
 - Rues et bâtiments : [© les contributeurs d'OpenStreetMap](https://www.openstreetmap.org/copyright), [© OpenMapTiles](https://openmaptiles.org), tuiles servies par [OpenFreeMap](https://openfreemap.org)
 - Relief : [Mapterhorn](https://mapterhorn.com/attribution)
 - Terrain de secours : IGN, BD TOPO et RGE ALTI, Licence Ouverte
