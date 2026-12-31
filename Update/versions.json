@@ -1,14 +1,14 @@
 {
  "jeu": "Projet Msca",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "lanceur": "25.2.2",
  "fichiers": [
   {
    "nom": "0-programme",
-   "version": "28.0.0",
-   "fichier": "0-programme-28.0.0.gzl",
-   "octets": 536538,
-   "sha256": "01062b5bb986b19c6859bcbad71dd5a120dc836c0400d2f260f731120586507c"
+   "version": "28.1.0",
+   "fichier": "0-programme-28.1.0.gzl",
+   "octets": 545099,
+   "sha256": "e00c91d3b947e17dc58adb99e5f3ee28764cafbbd2ee2f5ef6415d071c3819f3"
   },
   {
    "nom": "animaux",
@@ -82,17 +82,17 @@
   },
   {
    "nom": "programme",
-   "version": "28.0.0",
-   "fichier": "programme-28.0.0.gzl",
-   "octets": 536536,
-   "sha256": "78840b250b0112ec4ae631b1cbc76b66cc9a1fc0d6f09fe84fe43500fdaa6699"
+   "version": "28.1.0",
+   "fichier": "programme-28.1.0.gzl",
+   "octets": 545097,
+   "sha256": "ca60eccb585602bbbf677d206845e3dc08d1bbdf1e14f2f35f5faef6d968799b"
   },
   {
    "nom": "sons",
-   "version": "1.0.0",
-   "fichier": "sons-1.0.0.gzl",
-   "octets": 1829610,
-   "sha256": "6550aff648a80e7126be0d6931fa29548a0c3719978c45f67a5c290da40e250c"
+   "version": "1.1.0",
+   "fichier": "sons-1.1.0.gzl",
+   "octets": 2091112,
+   "sha256": "36b052107656149c72acdaa16849c220a3a31b356c1a54b46f0640a9fd4898a4"
   },
   {
    "nom": "terrain",

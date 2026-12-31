@@ -155,7 +155,7 @@ Le saut change si Sly est arrêtée ou en mouvement : en courant, elle plonge et
 
 ### Marcher, monter, grimper
 
-![Sly pose les mains sur le toit, s'appuie sur les coudes, passe la jambe, puis se relève](images/23-grimper.jpg)
+![Sly pose les mains à plat sur le toit, se hisse, passe la jambe, puis se relève](images/23-grimper.jpg)
 
 Il n'y a aucune touche à retenir : avance vers l'objet.
 
@@ -163,7 +163,7 @@ Il n'y a aucune touche à retenir : avance vers l'objet.
 |---|---|
 | Une marche, un trottoir | Elle passe sans ralentir |
 | Jusqu'à 1 m environ | Elle monte toute seule |
-| Jusqu'à 1,50 m environ | Elle s'appuie, pose le coude, passe la jambe et se relève dessus |
+| Jusqu'à 1,50 m environ | Elle pose les mains à plat, se hisse, passe la jambe et se relève dessus |
 | Plus haut | Il faut trouver un autre appui, une voiture par exemple |
 
 Quand tu ne touches à rien, elle attend à sa façon : elle regarde autour d'elle, tape du pied, met la main sur la hanche ou rajuste sa casquette. Le moindre mouvement l'interrompt.
@@ -172,7 +172,7 @@ Elle traverse les vraies ouvertures : portes, brèches, arches, conteneurs ouver
 
 ### Les deux armes
 
-![Le fusil à l'épaule, en main, en joue, puis rechargé](images/20-armes.jpg)
+![Le revolver dans son étui, tenu à deux mains, puis le fusil en main et en joue](images/20-armes.jpg)
 
 | | Revolver | Fusil à pompe |
 |---|---|---|
@@ -181,7 +181,9 @@ Elle traverse les vraies ouvertures : portes, brèches, arches, conteneurs ouver
 | Portée | 80 m | 45 m, en gerbe : plusieurs zombies peuvent être touchés d'un coup |
 | Cadence | Rapide | Une cartouche par seconde environ, le temps de pomper |
 
-Quand Sly tient le revolver, le fusil est à son épaule gauche. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin. Un zombie abattu est projeté en arrière avant de tomber, plus loin au fusil qu'au revolver.
+Le revolver est rangé dans un étui, sur la hanche droite. Le fusil est à l'épaule gauche quand Sly ne s'en sert pas. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin. Un zombie abattu est projeté en arrière avant de tomber, plus loin au fusil qu'au revolver.
+
+Au casque, tu entends d'où viennent les zombies : devant, derrière ou sur le côté. Un grognement étouffé vient de derrière un mur.
 
 ### Casser le décor
 
