@@ -6,7 +6,7 @@ Gratuit : ni vente, ni don, ni publicité.
 
 [Télécharger](#1-installer) · [Site web](https://www.projetmsca.eu) · [Vidéos](https://www.youtube.com/@ProjetMsca)
 
-![Le jeu : une dizaine de zombies et un lion avancent vers Sly, devant une centrale à charbon en ruine](images/03-en-jeu.png)
+![Le jeu : une dizaine de zombies avancent vers Sly dans l'herbe, devant une centrale à charbon en ruine](images/03-en-jeu.png)
 
 Où en est le projet : le jeu principal est en construction. Ce dépôt contient le programme prêt à lancer, ses mises à jour et ce guide. Il ne contient pas le code source.
 
@@ -31,7 +31,7 @@ Un seul fichier suffit :
 
 1. Télécharge [Projet-Msca.exe](https://github.com/agentia-GIT/sly/raw/main/Lanceur/Projet-Msca.exe) (98 Mo).
 2. Double-clique dessus. Il installe le jeu pour toi seul, sans droits d'administrateur, pose un raccourci sur le bureau et dans le menu Démarrer, puis lance le jeu.
-3. Au premier lancement, le jeu télécharge le reste tout seul (environ 85 Mo) : un trait noir avance en haut de la fenêtre.
+3. Au premier lancement, le jeu télécharge le reste tout seul (environ 100 Mo) : un trait noir avance en haut de la fenêtre.
 
 Tu peux ensuite supprimer `Projet-Msca.exe`.
 
@@ -62,7 +62,7 @@ Un souci sous Windows ? Dis-le dans [Issues](https://github.com/agentia-GIT/sly/
 | 3 | Pays et ville |
 | 4 | Jour ou nuit, température, pluie en mm et vent en km/h, en direct |
 | 5 | Lancer le jeu principal. Tant qu'il n'est pas livré, le bouton tremble |
-| 6 | Plein écran ou fenêtre |
+| 6 | Plein écran ou fenêtre. En plein écran, Sly garde la même taille : tu vois simplement plus de décor autour d'elle |
 | 7 | L'écusson de Sly |
 
 ## 3. Les réglages
@@ -106,6 +106,10 @@ Les données ne demandent ni compte ni clé. Elles sont gardées sur ton PC, dan
 
 Les régions peu cartographiées ont moins de bâtiments : c'est l'état des données libres, pas une panne.
 
+Pendant le chargement, le plan du quartier se dessine trait par trait : relief, eau, bois, routes, puis bâtiments. Il bascule ensuite, les murs se lèvent, et la partie commence.
+
+À l'horizon, les montagnes sont celles du lieu, jusqu'à 28 km.
+
 ### Le ciel et l'air
 
 La fumée couvre le ciel, des villes mortes se découpent à l'horizon et quelques épaves brûlent encore. L'air change avec le climat et suit le vent du lieu.
@@ -122,14 +126,18 @@ La fumée couvre le ciel, des villes mortes se découpent à l'horizon et quelqu
 
 ![Six climats, six ambiances](images/19-ambiances.jpg)
 
+Quand le vent réel dépasse 45 km/h, il lève une tempête : de neige dans le froid, de sable dans les pays arides. On y voit moins loin.
+
 Le nombre de particules baisse avec la qualité.
 
 ### La lumière
 
-![Pluie, tir de nuit, voiture en feu et neige](images/21-image-et-casse.jpg)
+![Pluie, tir de nuit, fumée d'une épave et orage](images/21-image-et-casse.jpg)
 
 - L'image va du noir profond au blanc. La seule couleur est le rouge du sang, sur les zombies et les animaux touchés, puis au sol.
-- Le soleil et la lune donnent de vraies ombres au décor, et la brume a une vraie épaisseur, plus dense près du sol.
+- Les ombres suivent l'heure réelle du lieu. Longues le matin et le soir, courtes à midi, elles s'effacent sous un ciel couvert et reviennent la nuit quand la lune est assez pleine. Celles des nuages glissent sur le sol.
+- La brume a une vraie épaisseur, plus dense près du sol. La fumée des incendies proches aussi.
+- L'eau a des vagues, de l'écume au bord et des reflets de soleil. L'écorce mouillée fonce et brille.
 - La pluie et la neige tombent en gouttes et en flocons, avec leurs éclaboussures au sol.
 - Les tirs, les incendies et les éclairs éclairent vraiment le décor, et les obstacles font de l'ombre.
 - Quand il pleut dans le lieu réel, la terre fonce, des flaques se forment et tout s'y reflète.
@@ -184,6 +192,19 @@ Elle traverse les vraies ouvertures : portes, brèches, arches, conteneurs ouver
 Le revolver est rangé dans un étui, sur la hanche droite. Le fusil est à l'épaule gauche quand Sly ne s'en sert pas. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin. Un zombie abattu est projeté en arrière avant de tomber, plus loin au fusil qu'au revolver.
 
 Au casque, tu entends d'où viennent les zombies : devant, derrière ou sur le côté. Un grognement étouffé vient de derrière un mur.
+
+### Ce qui te blesse aussi
+
+![Le feu, un arc électrique et une tempête](images/25-dangers.jpg)
+
+| Danger | Ce qu'il fait | Comment l'éviter |
+|---|---|---|
+| Le feu | Plus tu es près, plus tu perds de vie. Au cœur des flammes, tu tiens moins de 4 secondes. Tu brûles encore un court moment en sortant | Reste à 3 mètres |
+| L'arc électrique | Il saute d'un transformateur ou d'un pylône abîmé, jusqu'à 2,4 m, plus loin sous la pluie | Contourne ce qui crache des étincelles |
+| La fumée | Elle étouffe lentement | Passe du côté du vent |
+| La chute | Sans mal jusqu'à 2,60 m. À 5 m, un tiers de ta vie | Descends par étapes |
+
+Un pictogramme apparaît près de la vie : flamme, éclair ou fumée.
 
 ### Casser le décor
 
@@ -275,15 +296,15 @@ Il y en a 50 aussi, choisis de la même façon : papillons, fourmis en file, cig
 
 ## 7. Les ruines, les monuments, les ponts et les véhicules
 
-Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Aux façades pendent des volets, des gouttières, des câbles et des balcons tordus. Les dégâts changent à chaque partie. Depuis la version 28, il y a deux fois plus d'objets sur la carte.
+Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit tombé, gravats et tags laissés par les survivants. Aux façades pendent des volets, des gouttières, des câbles et des balcons tordus. Les dégâts changent à chaque partie. La brique, la pierre, le béton et la rouille viennent de vraies photos de matières. Depuis la version 28, il y a deux fois plus d'objets sur la carte.
 
 ![Bâtiments en ruine](images/09-ruines.jpg)
 
 ### Les plantes
 
-Les 92 arbres et arbustes ont de vraies feuilles, une écorce et un port propres à leur espèce. Le feuillage laisse passer la lumière et bouge avec le vent du lieu.
+Les 92 arbres et arbustes ont été refaits en version 29 : des branches qui poussent comme sur un vrai arbre, des rameaux et une écorce tirés de vraies photos. Le feuillage laisse passer la lumière et bouge avec le vent du lieu. Au sol, l'herbe sèche se couche sous le vent et sous les pas de Sly.
 
-![Forêt tropicale, savane, garrigue et brouillard](images/24-nature.jpg)
+![Forêt tropicale, branches vues d'en dessous, garrigue et forêt tempérée](images/24-nature.jpg)
 
 ### Les monuments
 
@@ -313,9 +334,9 @@ De grandes installations à l'abandon servent de repères de loin. Il en existe 
 
 ### Les véhicules
 
-Les 50 véhicules vont de 1990 à 2026. Tu croises surtout ceux de la région : camions décorés au Pakistan, bus à étage au Royaume-Uni. Les modèles sont génériques, sans marque.
+Les 50 véhicules vont de 1990 à 2026. Tu croises surtout ceux de la région : camions décorés au Pakistan, bus à étage au Royaume-Uni. Les modèles sont génériques, sans marque. Leur tôle est enfoncée et froissée.
 
-![Des voitures et un camion à l'abandon dans le jeu](images/13-vehicules-en-jeu.jpg)
+![Quatre véhicules à l'abandon dans le jeu](images/13-vehicules-en-jeu.jpg)
 
 ![Les 50 véhicules, leur pays et leur année](images/14-vehicules.jpg)
 
@@ -374,6 +395,8 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Relief : [Mapterhorn](https://mapterhorn.com/attribution)
 - Terrain de secours : IGN, BD TOPO et RGE ALTI, Licence Ouverte
 - Météo : [Open-Meteo](https://open-meteo.com), CC BY 4.0
+- Écorces et matières : [ambientCG](https://ambientcg.com) et [Poly Haven](https://polyhaven.com), CC0
+- Rameaux et feuilles : [EZ-Tree](https://github.com/dgreenheck/ez-tree), © 2024 Daniel Greenheck, licence MIT
 - Sons : Pixabay et Mixkit
 - Moteur 3D : three.js, licence MIT. Finition des objets, des véhicules, des monuments et des animaux : Blender, logiciel libre. Fenêtre du lanceur : Electron, licence MIT. Installateur : NSIS et 7-Zip
 
