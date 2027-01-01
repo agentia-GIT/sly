@@ -6,7 +6,7 @@ Gratuit : ni vente, ni don, ni publicité.
 
 [Télécharger](#1-installer) · [Site web](https://www.projetmsca.eu) · [Vidéos](https://www.youtube.com/@ProjetMsca)
 
-![Le jeu : une dizaine de zombies avancent vers Sly dans l'herbe, devant une centrale à charbon en ruine](images/03-en-jeu.png)
+![Le jeu : cinq zombies avancent vers Sly dans l'herbe sèche, entre une maison en ruine et une ville morte](images/03-en-jeu.png)
 
 Où en est le projet : le jeu principal est en construction. Ce dépôt contient le programme prêt à lancer, ses mises à jour et ce guide. Il ne contient pas le code source.
 
@@ -161,6 +161,8 @@ Le nombre de particules baisse avec la qualité.
 
 Le saut change si Sly est arrêtée ou en mouvement : en courant, elle plonge et roule. Elle dégaine toute seule quand un danger approche.
 
+![Sly, sa casquette, sa queue de cheval et son fusil dans le dos](images/26-sly.jpg)
+
 ### Marcher, monter, grimper
 
 ![Sly pose les mains à plat sur le toit, se hisse, passe la jambe, puis se relève](images/23-grimper.jpg)
@@ -300,11 +302,15 @@ Plus personne n'entretient les bâtiments : murs percés, toits crevés, enduit 
 
 ![Bâtiments en ruine](images/09-ruines.jpg)
 
+### Les sols et les roches
+
+En version 30, le sol n'est plus dessiné en carrés ni en lignes droites. La terre, l'herbe sèche, les feuilles mortes, les cailloux et la boue se mélangent comme dans la nature. Les routes s'émiettent sur les bords, se fissurent et se couvrent de terre. Les lacs et les rivières ont une berge de boue et de galets. Les cailloux, les gravats et les rochers viennent de vraies roches numérisées.
+
 ### Les plantes
 
 Les 92 arbres et arbustes ont été refaits en version 29 : des branches qui poussent comme sur un vrai arbre, des rameaux et une écorce tirés de vraies photos. Le feuillage laisse passer la lumière et bouge avec le vent du lieu. Au sol, l'herbe sèche se couche sous le vent et sous les pas de Sly.
 
-![Forêt tropicale, branches vues d'en dessous, garrigue et forêt tempérée](images/24-nature.jpg)
+![Un lac bordé de boue, des rochers dans l'herbe, un désert craquelé et une plaine sous la neige](images/24-nature.jpg)
 
 ### Les monuments
 
@@ -395,7 +401,7 @@ Le fichier [`versions.json`](Update/versions.json) donne les versions en cours e
 - Relief : [Mapterhorn](https://mapterhorn.com/attribution)
 - Terrain de secours : IGN, BD TOPO et RGE ALTI, Licence Ouverte
 - Météo : [Open-Meteo](https://open-meteo.com), CC BY 4.0
-- Écorces et matières : [ambientCG](https://ambientcg.com) et [Poly Haven](https://polyhaven.com), CC0
+- Écorces, sols, roches et matières : [ambientCG](https://ambientcg.com) et [Poly Haven](https://polyhaven.com), CC0
 - Rameaux et feuilles : [EZ-Tree](https://github.com/dgreenheck/ez-tree), © 2024 Daniel Greenheck, licence MIT
 - Sons : Pixabay et Mixkit
 - Moteur 3D : three.js, licence MIT. Finition des objets, des véhicules, des monuments et des animaux : Blender, logiciel libre. Fenêtre du lanceur : Electron, licence MIT. Installateur : NSIS et 7-Zip

@@ -1,14 +1,14 @@
 {
  "jeu": "Projet Msca",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "lanceur": "25.2.2",
  "fichiers": [
   {
    "nom": "0-programme",
-   "version": "29.0.0",
-   "fichier": "0-programme-29.0.0.gzl",
-   "octets": 2590667,
-   "sha256": "9337766014891aee358ecf51e0d22bc17beb8bafbd9a319ff9a30fb4407e376c"
+   "version": "30.0.0",
+   "fichier": "0-programme-30.0.0.gzl",
+   "octets": 5110226,
+   "sha256": "06019a80bcf1d6b8c3b52af92464a061a0ac6f85bc06efbc067d181d3a0328d8"
   },
   {
    "nom": "animaux",
@@ -26,17 +26,17 @@
   },
   {
    "nom": "equipement_energies",
-   "version": "5.0.0",
-   "fichier": "equipement_energies-5.0.0.gzl",
-   "octets": 7701072,
-   "sha256": "fe87d513b961519a65855c6aedf21b5556364206244c198b3ddaad13418c6a1c"
+   "version": "6.0.0",
+   "fichier": "equipement_energies-6.0.0.gzl",
+   "octets": 8632537,
+   "sha256": "4faea33677bdef0318ed97858deed5185a0c21102e9b5d7bb5eddca3c05c9726"
   },
   {
    "nom": "heroine",
-   "version": "2.0.0",
-   "fichier": "heroine-2.0.0.gzl",
-   "octets": 3742350,
-   "sha256": "12d5487b882db365ef3e8f52ec05491a831c122bd3f1aa9459b37cca66589493"
+   "version": "3.0.0",
+   "fichier": "heroine-3.0.0.gzl",
+   "octets": 3766085,
+   "sha256": "160d4abd2031ac00a9b71ae33b1415f27cbf5daf51a1e4b67fcaa269e7401c03"
   },
   {
    "nom": "insectes",
@@ -47,24 +47,24 @@
   },
   {
    "nom": "monuments",
-   "version": "4.0.0",
-   "fichier": "monuments-4.0.0.gzl",
-   "octets": 14600314,
-   "sha256": "ca63510e12832b73de08ba1cf6d2573a72db0b9a44db16cb5beaa052b98baf9f"
+   "version": "5.0.0",
+   "fichier": "monuments-5.0.0.gzl",
+   "octets": 17148398,
+   "sha256": "b0fc4b51b53f86b9fc4fc8f19c629e53d3149a1ecdec5af402ee0152e42441ff"
   },
   {
    "nom": "monuments_2",
-   "version": "1.0.0",
-   "fichier": "monuments_2-1.0.0.gzl",
-   "octets": 15592521,
-   "sha256": "99ef107c102e379110f517dfe68b32d3e6cfbd6b3f0615ad05ea99e71603e5e9"
+   "version": "2.0.0",
+   "fichier": "monuments_2-2.0.0.gzl",
+   "octets": 18617507,
+   "sha256": "923cff1600ad3b5e187388dbb2f4e78566630f1d30451fcf64d0f3a29262184d"
   },
   {
    "nom": "objets",
-   "version": "5.0.0",
-   "fichier": "objets-5.0.0.gzl",
-   "octets": 8948414,
-   "sha256": "88e606771d5a6aaa4ab30bfcf2129e0610aad3db895f43f7a063a34b8c208514"
+   "version": "6.0.0",
+   "fichier": "objets-6.0.0.gzl",
+   "octets": 9581286,
+   "sha256": "db78a85d084bd9458c03c07fcc4017091bfb93bec5f6eb06eece701cbd38a1a9"
   },
   {
    "nom": "oiseaux",
@@ -75,17 +75,17 @@
   },
   {
    "nom": "passages",
-   "version": "3.0.0",
-   "fichier": "passages-3.0.0.gzl",
-   "octets": 13112767,
-   "sha256": "f5a3cdb4c9e56b821574d7e08f747465425d2cb55039e247ba3dc2f3528239f9"
+   "version": "4.0.0",
+   "fichier": "passages-4.0.0.gzl",
+   "octets": 15886997,
+   "sha256": "d7bc85cf969681b4fb5e07c16d41bf8fcff6ef90e9af3c82ea080461ffeaa024"
   },
   {
    "nom": "programme",
-   "version": "29.0.0",
-   "fichier": "programme-29.0.0.gzl",
-   "octets": 2590665,
-   "sha256": "b5e5246034861583a6024026841d9c324ed559f11693d5003006bda0a3329410"
+   "version": "30.0.0",
+   "fichier": "programme-30.0.0.gzl",
+   "octets": 5110224,
+   "sha256": "aa74e261eb36ed6ddf78239f8a564131e4cb50dafd930ab925feddc1d8e75349"
   },
   {
    "nom": "sons",
