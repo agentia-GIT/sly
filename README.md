@@ -1,6 +1,6 @@
 # Sly : Projet Msca
 
-Jeu de survie à la troisième personne, en noir, blanc et gris. Une seule couleur : le rouge du sang. Sly, seule avec son revolver et son fusil à pompe, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation, les animaux, les oiseaux et les insectes suivent son climat, sous un ciel de fin du monde.
+Jeu de survie à la troisième personne, en noir, blanc et gris. Une seule couleur : le rouge du sang. Sly, seule avec son revolver, son fusil à pompe et sa machette, face aux zombies et aux animaux sauvages. Chaque partie se joue dans un vrai quartier, quelque part dans le monde, avec son relief, ses bâtiments et sa météo. La végétation, les animaux, les oiseaux et les insectes suivent son climat, sous un ciel de fin du monde.
 
 Gratuit : ni vente, ni don, ni publicité.
 
@@ -151,7 +151,7 @@ Le nombre de particules baisse avec la qualité.
 |---|---|---|
 | Se déplacer | Flèches | Stick gauche |
 | Regarder, viser | Souris | Stick droit |
-| Tirer | Clic gauche | RT |
+| Tirer, frapper | Clic gauche | RT |
 | Changer d'arme | Molette de la souris | Y |
 | Recharger le fusil | R, ou tout seul après un moment | X |
 | Courir | Ctrl droit | Clic du stick gauche |
@@ -180,18 +180,28 @@ Quand tu ne touches à rien, elle attend à sa façon : elle regarde autour d'el
 
 Elle traverse les vraies ouvertures : portes, brèches, arches, conteneurs ouverts. Elle ne passe pas à travers un mur.
 
-### Les deux armes
+### Les trois armes
 
 ![Le revolver dans son étui, tenu à deux mains, puis le fusil en main et en joue](images/20-armes.jpg)
 
-| | Revolver | Fusil à pompe |
-|---|---|---|
-| Au départ | 50 balles | 20 cartouches, dont 6 dans le fusil |
-| Zombie | Une balle dans la tête, sinon de 1 à 10 | 2 coups |
-| Portée | 80 m | 45 m, en gerbe : plusieurs zombies peuvent être touchés d'un coup |
-| Cadence | Rapide | Une cartouche par seconde environ, le temps de pomper |
+| | Revolver | Fusil à pompe | Machette |
+|---|---|---|---|
+| Au départ | 50 balles | 20 cartouches, dont 6 dans le fusil | Toujours là, sans munitions |
+| Zombie | Une balle dans la tête, sinon de 1 à 10 | 2 coups | 2 coups |
+| Portée | 80 m | 45 m, en gerbe : plusieurs zombies peuvent être touchés d'un coup | Environ 1 m, un zombie à la fois |
+| Cadence | Rapide | Une cartouche par seconde environ, le temps de pomper | Deux coups qui s'enchaînent |
+| Bruit | Attire à 30 m | Attire à 34 m | N'attire personne |
 
 Le revolver est rangé dans un étui, sur la hanche droite. Le fusil est à l'épaule gauche quand Sly ne s'en sert pas. Les six barrettes du cartouche montrent ce qu'il reste dans le fusil, le petit chiffre la réserve. Elle recharge cartouche par cartouche. Tu peux tirer sans attendre la fin. Un zombie abattu est projeté en arrière avant de tomber, plus loin au fusil qu'au revolver.
+
+![La machette à la ceinture, en main, puis plantée dans un zombie](images/27-machette.jpg)
+
+La machette arrive avec la version 30.1. Elle est dans un étui de cuir, sur la hanche gauche. La molette passe du revolver au fusil, puis à la machette. Quand il ne reste plus une balle ni une cartouche, un clic suffit : Sly la sort toute seule.
+
+- Vise à peu près : elle se tourne vers le zombie le plus proche et fait le pas qui manque.
+- La lame se plante dans le corps et s'arrête. Le zombie recule d'un pas, et son attaque est coupée. Sly ressort la lame et peut enchaîner.
+- Si tu cliques trop tôt, le coup part dès qu'il peut.
+- Elle ne fait rien aux animaux ni aux objets pour l'instant.
 
 Au casque, tu entends d'où viennent les zombies : devant, derrière ou sur le côté. Un grognement étouffé vient de derrière un mur.
 
@@ -229,7 +239,8 @@ Aucun ne ressemble au suivant. Certains ont une chemise en lambeaux, les côtes 
 
 ### Survivre
 
-- Au revolver, une balle dans la tête suffit, sinon il en faut de 1 à 10. Au fusil, deux coups.
+- Au revolver, une balle dans la tête suffit, sinon il en faut de 1 à 10. Au fusil ou à la machette, deux coups.
+- Garde la machette pour un zombie isolé : elle ne fait pas de bruit, donc les autres ne viennent pas.
 - Grimpe sur une voiture : au-dessus de 1,15 m, les zombies ne t'atteignent plus. Les grands animaux, eux, montent plus haut.
 - Un vent de face te ralentit, un vent fort de côté te pousse.
 - Les bâtiments en ruine s'ouvrent par une porte ou une brèche. On peut aussi tirer par les fenêtres.

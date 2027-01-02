@@ -1,14 +1,14 @@
 {
  "jeu": "Projet Msca",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "lanceur": "25.2.2",
  "fichiers": [
   {
    "nom": "0-programme",
-   "version": "30.0.0",
-   "fichier": "0-programme-30.0.0.gzl",
-   "octets": 5110226,
-   "sha256": "06019a80bcf1d6b8c3b52af92464a061a0ac6f85bc06efbc067d181d3a0328d8"
+   "version": "30.1.0",
+   "fichier": "0-programme-30.1.0.gzl",
+   "octets": 5120430,
+   "sha256": "cd22aaa76776201cdbaaa9351682677349f4d66079ea3ba16bac37d668f20f48"
   },
   {
    "nom": "animaux",
@@ -82,10 +82,10 @@
   },
   {
    "nom": "programme",
-   "version": "30.0.0",
-   "fichier": "programme-30.0.0.gzl",
-   "octets": 5110224,
-   "sha256": "aa74e261eb36ed6ddf78239f8a564131e4cb50dafd930ab925feddc1d8e75349"
+   "version": "30.1.0",
+   "fichier": "programme-30.1.0.gzl",
+   "octets": 5120428,
+   "sha256": "bfbb8cb6219473cdbad8d354ef1a162818a69a434837b4c95727f7e7ac004a86"
   },
   {
    "nom": "sons",
